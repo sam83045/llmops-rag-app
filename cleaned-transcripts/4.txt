@@ -1,0 +1,3054 @@
+﻿Hi everyone, how are you all?
+My voice is clearly audible, please confirm me.
+Is my audio audible?
+Perfect, fine.
+How are you all?
+All doing good?
+Great, so let's wait for another minute and then we will start with the session.
+Today's session will be my favorite.
+Because in today's session, we will discuss the AI landscape of India.
+Also, we will put light on the open source landscape.
+Will there be open source in the actual open source?
+Also, we will discuss that recently AI has attacked a cyber.
+We will put light on it and we will talk about the new models.
+So this will be today's agenda and we will learn a lot today.
+We will discuss a lot of things.
+So let's wait for another one minute and then we can start with the session.
+Till then, if anyone has any doubts, they can please ask.
+Good evening, good evening everyone.
+Okay, so how many of you attended the loop engineering class by Rupinder?
+Anyone in the session?
+Perfect.
+I would suggest those who have not attended, you should definitely attend it once.
+Because loop engineer is a very famous term these days.
+We will discuss this in today's lecture as well.
+But here we will cover only the theoretical aspect.
+Rupinder has practically covered all those things.
+So you should definitely go and watch the lecture on loop engineering.
+Okay, so let's start.
+Shall we start?
+Everyone, quick yes or no?
+Let's start.
+First of all, let's understand the AI landscape of India.
+Let's first discuss about the whole AI landscape of India.
+Recently, the minister of Andhra Pradesh went to Korea and he invited Samsung to come to our country and establish AI infrastructure.
+Reliance and Meta collaboration has recently taken place.
+Sarvam, the indigenous AI of India, has now opened a very vast hiring pool.
+India and Japan have recently met.
+There have been a lot of discussions about AI.
+Along with that, the government is now trying to make a new law that is only related to AI.
+So in the last 8-10 days, there have been a lot of discussions around AI in India.
+There have been a lot of news regarding it.
+Whether it is at the private firms level, central government level, state government level, private and public, or combination level.
+There have been a lot of news from India in the last 10 days.
+So let's start with the very important news that is 16 India and Japan annual summits.
+There was an annual summit between India and Japan on July 2nd and July 3rd.
+Now, there are total 120 plus MOUs signed in this annual summit.
+Now, some of those MOUs are related to AI and tech.
+Let's discuss them.
+Before discussing this, let's understand the landscape of both the countries.
+If I talk about India, India has massive manpower.
+We have highly technical person, highly skilled engineers, highly skilled manpower, which is capable to achieve anything.
+But we don't have options to employ this highly skilled manpower.
+Even if I employ it, we don't have that AI infrastructure in India where this highly skilled manpower can showcase its skills.
+The infrastructure which can train the AI model, can influence it, can fine tune it, we don't have such models.
+This is the landscape of India.
+Now, let's talk about the landscape of Japan.
+If I talk about the landscape of Japan, Japan is very much good in hardware.
+And in fact, we all know the fact that Japanese companies are known for their products.
+It means, sentiment is there that if it comes from Japan, the research will be good, the hardware will be good, the quality will be good.
+We all have a sentiment.
+Japan is known for its hardware.
+But Japan has a big problem.
+They have good hardware but their population is an aging population.
+Their majority of the population is the retiring population.
+The retired population will retire in some time.
+They need very less working population.
+India has a lot of working population but India doesn't have hardware.
+Japan has hardware but also working population.
+So, what happened in actual, the AI summit which took place on 2nd and 3rd July, India-Japan annual summit,
+leaders of both the countries tried to fix each other problem.
+Japan is saying to India that I will give you hardware, I will give you technology.
+India is saying to Japan that I will provide you resources, manpower and non-manpower.
+This was the theme around this AI summit.
+Sorry, India-Japan annual summit.
+Now, in this India-Japan annual summit, the decisions taken, let's see them once.
+So, in the AI and tech field, whatever decisions taken in India-Japan annual summit,
+I can categorize it in four broad categories.
+The first category is full stack infrastructure deal, data and hardware.
+We all know that AI is no more about software.
+AI needs machines, AI needs hardware on which AI can run.
+So, keeping this in mind, what India and Japan has done,
+they have agreed to partner on a full AI stack.
+Which means, these two companies together will develop hardware and software,
+both will manage each other and on both aspects,
+hardware and software, on both aspects will help each other.
+So, the first discussion of hardware was around semiconductors and GPU reliance.
+We all know that AI runs on hardware, high process chips,
+which we call GPUs. We all know that.
+Now, what is the main product of GPUs? Your semiconductor.
+Currently, if I talk about the current,
+the supply of GPUs and semiconductors is very concentrated.
+In some people's hands, the majority of the supply is due to which geopolitical vulnerability is created.
+We just saw that in the Iran war, the state of Hormuz closed,
+what happened in the whole world due to geopolitical vulnerability?
+Because the majority of the oil goes to the whole world due to that state of Hormuz.
+So, this problem is also here.
+Most of the GPUs, advanced semiconductors,
+have very limited population access.
+Meaning, very few people are handling the entire space.
+Due to which geopolitical vulnerability comes,
+that these few powers have taken any decision and the whole world will be affected.
+So, what decision Japan took, Japan said,
+that Japan will help India in semiconductor manufacturing.
+It will provide India with equipment and specialized materials
+for semiconductor manufacturing.
+And India's domestic chip manufacturing industry,
+what will it do? It will increase it.
+And in return, India will give Japan massive light,
+green energy and engineering workforce,
+which is needed to establish this semiconductor setup.
+So, basically, what is the aim?
+The aim is to create a closed loop supply chain between the two countries.
+Where global vulnerabilities are hidden,
+the supply between these two countries is disrupted.
+The first decision was taken on the hardware front.
+The second decision was taken on the data centers and green compute.
+Now, again, to run AI, millions of servers should run simultaneously.
+And to run these servers, again, we need water, electricity,
+all these things.
+So, the government of both sides decided that
+we will all, both will invest in next generation data centers,
+which will be made in India.
+Mark my words, will be made in India.
+Benefits will be discussed further.
+What are the benefits of being in India?
+But for now, keep in mind that the data centers that are to be made in India.
+And the data centers that will be made will be based on green AI principle.
+Meaning, the electricity that will come to run them will also come in green way,
+will be eco-friendly and will cool them.
+That will also be done in green way and will be eco-friendly.
+What Japanese companies will do is,
+they will bring their advanced cooling technologies and energy efficient hardware to India.
+And India, instead of that, will provide them green energy
+and will also provide manpower to establish and run those infrastructure.
+So, the first deal between India and Japan is on hardware front.
+And the two major decisions taken on hardware front,
+that was around the semiconductors and GPU establishment
+with the help of both the countries in India.
+Established in India.
+Second aspect, on which both the countries have talked,
+that aspect is building a software and multilingual AI ecosystem.
+Now, you understand one thing,
+till now, whatever software you have,
+AI, they are majorly owned by USA.
+You can say, West countries.
+Due to the existence of West countries,
+in AI, there is a lot of dominance of English language.
+It is very much dominated.
+And, now, it has been reduced,
+but still, these AI are biased towards Western countries.
+You ask AI, generate me 10 male name or female name,
+there is high probability,
+they will give you names of Western countries,
+John, Alpha, Adam, you will not get names like these.
+Ramu, Suresh, Hira, you will not get names like these.
+So, they are basically biased towards Western countries.
+So, identifying this problem,
+what both the countries have decided,
+that now they will make their sovereign models.
+They will make their own models on their own languages.
+Such models that will support their languages.
+So, for this, they have done,
+both the governments have made their top pioneers institute
+to tie up with each other for R&D, research and development.
+Indian government's Bharat Jain Tech Foundation,
+which is basically led by IIT Bombay,
+one of the most pioneer institutes of India,
+and I am not wrong to say of the world,
+India's Bharat Jain Tech Foundation,
+that is basically led by IIT Bombay,
+will jointly do research and development
+with National Institute of Informatics of Japan and double-edged.
+Like India's IITs, same way NIAI in Japan.
+So, these top pioneers institutions,
+which are doing the most research in the AI field,
+now they both do research together.
+Whose research will be on?
+Multilingualism, means a model
+which can talk in multiple languages.
+Right?
+What will be the main focus of making these models?
+That these models can interact with 22 plus official languages
+which are registered in India.
+Right?
+And every language has its dialects.
+What I mean by dialects?
+Like we have a language Hindi.
+Hindi is a language.
+People speaking Haryanvi is a dialect of Hindi.
+People speaking Gadwali is a dialect of Hindi.
+Right?
+They don't have their own language.
+They don't have their own way of writing.
+They all write in Hindi only.
+But their slang, their tones, their words,
+their language is represented.
+So, this is dialect.
+So, these models will be basically integrating
+22 plus official Indian languages and their dialects
+and try to preserve the Japanese language.
+Right?
+If I tell you about Japanese language,
+it is a bit complex.
+Western models can't capture it well.
+Forget Japanese, you talk about Hindi,
+you talk about Sanskrit.
+These languages are complex.
+They have less web data
+because of which the models are unable to adapt well
+and they are unable to generate good results in these languages.
+So, both the institutes, Bharat Jain and NAA,
+they have collaborated or they have shaken hands
+and to work together on building a model
+which can understand these languages well.
+Right?
+Second, they have decided that they will train that model
+on scientific data.
+Because of which, these models can actually process the science,
+analyze the scientific data and they can actively help
+in researching of new medicines, advanced materials,
+solving complex engineering problems.
+I am sorry guys.
+Right?
+So, the main aim is that these models will be trained
+on scientific data.
+Right?
+And this scientific data will help these models
+to gain scientific knowledge.
+With the help of which, these models can be in future used
+for generating, discovering new medicines,
+designing advanced materials and complex engineering problems.
+Right?
+Third, the models which will be made,
+those models will be based on open source transparency means.
+All these models will be open source.
+Both the nations will be able to use it in their local start-up researches.
+Exactly. Right?
+And the main thing is that the data which will be taken
+to train both the models,
+will be used and its proper list will be made
+and it will be released to the public.
+So that people can trust that on this valid data
+or on such illegal data, it will not be trained.
+Right?
+Okay?
+Okay?
+Now, in the step of making sovereign AI,
+there is a decision to make sovereign AI.
+One more step has been taken here.
+And this is a very strategic decision, I felt.
+That strategic decision was that India's
+Sarvam AI will collaborate or partner with
+Japanese deep tech giant preferred networks.
+Japanese tech giant preferred networks
+is known for its hardware.
+Right?
+They make hardware, not these
+machine-made hardware.
+They are known for making one of the best quality
+machine-made hardware like robots.
+Such hardware. Right?
+Now, the Sarvam AI in India,
+it will actually collaborate with preferred networks.
+Very strategic.
+Why? I will tell you.
+Personally, I feel this.
+Because if at this point,
+if I only focus on making frontier models,
+at this point, if I focus only on making frontier models,
+I will be losing the game.
+Why?
+Because the frontier models like GPT, OpenA, Gemini,
+Dipsic, MinMax, DLM, Zai,
+they have reached that level that they are doing
+recursive self-improve.
+They are automatically improving themselves.
+These models have reached that level.
+Now, at this point,
+where everyone has already reached the finish line,
+if at that point,
+I start from the starting line, then I will lose the race.
+Okay, I should make frontier models,
+but this should not be my only focus.
+I will lose here.
+But if I am making a focus in another direction also,
+in that direction, I am saying that I integrate AI in hardware,
+just like Alexa.
+Right?
+This aspect is very unexplored.
+Now, how much hardware do you see in which AI has come?
+I don't guess that a very, you can say,
+a very revolutionary product has come
+whose hardware and software are both very good.
+Right?
+This has been increased a lot.
+So, all the AI and preferred network is actually trying to exploit this gap.
+What does this gap want to do?
+It wants to exploit.
+Right?
+So, this is a very strategic move.
+Because if I am sitting only on the basis of frontier models,
+I will never, never, never succeed in this.
+I will never succeed.
+And this strategic move seems to me because recently,
+in all the AI,
+I guess,
+who,
+can someone tell me Indian consulting companies,
+I have forgotten the name of the company.
+Can anyone tell me the name of Indian consulting companies except TCS?
+Anyone? No, Zuhua not.
+Wipro, Wipro, Wipro.
+I guess, Wipro is the company.
+I don't remember the name.
+Infosys, sorry,
+it is a tech company, Infosys.
+Right?
+Infosys has taken 10% stake of all the AI.
+Okay?
+This news has been almost a month.
+Okay?
+10% stake.
+Now, think for yourself,
+the Fortune 500 companies,
+there are almost 200 companies among those Fortune 500 companies,
+are the clients of Infosys.
+So you think for yourself,
+before building any actual frontier model,
+there is a very big channel to market yourself.
+If it is used strategically,
+Infosys marketing channel,
+because look Infosys is providing service,
+top Fortune 500,
+among 200 companies,
+is providing service.
+If it integrates AI in its service package,
+mind blowing, you can't imagine.
+Means, the biggest pain point is
+to channelize yourself, to market,
+that pain point is the end of all AI.
+So all AI is winning in channelizing way,
+second all AI is winning in hardware way,
+we prefer that.
+So, recently all AI have been moving,
+I find it very strategic and,
+I mean, I am feeling very good,
+the way all AI are moving,
+channelizing yourself,
+putting yourself in multiple aspects,
+I guess all the founders of AI,
+the core team,
+they also understood that,
+if you will only depend on frontier models,
+then you will lose the game.
+Okay?
+Right?
+So, what is their plan now?
+That all AI and preferred network,
+these both will collaborate,
+where India will bring the agility and watch data sets on the table,
+means software will bring it,
+and Japan will bring decades of expertise in robotics and industrial automation,
+and these both will be combined to make a new product.
+This is their main goal.
+How much success is there, that is the future thing,
+but yes, the vision is very interesting to me.
+Okay?
+Third aspect on which the discussion has taken place,
+India-Japan AI Summit,
+that is human capital partner.
+Now,
+hardware and software,
+both are of no use alone,
+until and unless human is involved.
+So, Japan has decided that,
+they will bring 500 engineers from India.
+Although this number is very less,
+means very less,
+we can consider it as,
+means even if we don't consider,
+then it will not make any difference,
+this is such a small number.
+Right?
+Okay?
+Just a minute, guys.
+I'm so sorry.
+Okay.
+So, Japan is planning that,
+they will bring 500 engineers from India.
+Right?
+Now, see,
+the future is very interesting to me.
+So,
+I'm very excited to see,
+how the future will be for India.
+So,
+I'm very excited to see,
+how the future will be for India.
+So,
+I'm very excited to see,
+how the future will be for India.
+So,
+Right?
+Now, see,
+this is all the number is less,
+but again,
+something has started.
+Right?
+Now,
+all the 500 engineers,
+they will not be freshers.
+They will be freshers also,
+but,
+AI scientists,
+researchers,
+engineers,
+top level engineers,
+they will also be there.
+Okay?
+So, what will happen?
+Japan want to actually take,
+the top tier talent from India,
+into their country,
+so that the collaboration,
+India-Japan,
+will keep on increasing.
+Okay?
+To do this,
+Japan will streamline the visa process.
+Okay?
+Along with that,
+Japan will set up an institution in India,
+to teach Indian tech people,
+about the Japanese language,
+and corporate culture,
+so that,
+when they come to Japan,
+they can easily,
+you can say,
+they can easily,
+transit,
+or they can easily,
+gel up with the Japanese culture,
+and Japanese people.
+Okay?
+Now, what is happening with this?
+India is giving their manpower,
+the skilled manpower,
+and Japan is giving their hardware.
+That you come and work here,
+and let both the nations step.
+Third aspect was this.
+Fourth aspect,
+about which we have talked,
+India-Japan AI Summit,
+that is,
+AI Governance and Cyber Security Protocol.
+Again,
+a very hot topic,
+which is going on.
+Check it.
+You all can see,
+deepfakes,
+manipulated elections,
+or manipulated audio,
+this is being used a lot,
+this is going on in the market,
+this is going on in the market,
+all because of AI.
+Right?
+So, both the countries have decided,
+that whatever AI will be made,
+that will be governed properly.
+So, what both the countries have done,
+both the countries,
+Japan has actually praised the AI for all philosophy,
+which the Indian government is basically preaching,
+that AI should be followed.
+Right?
+And along with it,
+India praised Japan's Hiroshima AI process.
+Basically, this is a policy,
+which G7 countries have signed,
+regarding governance of it.
+Right?
+So, both have praised the policies,
+and they both have combined,
+to a same vote,
+that if ever in world leaders,
+voting will be done,
+about how AI governance should be,
+then India and Japan will be on the same boat.
+Right?
+Along with it,
+whatever development will be there,
+between India and Japan,
+through this path,
+that development will always be tested a lot.
+Right?
+High-level testing will be done,
+biases will be checked,
+breaks will be checked,
+where it is performing,
+where it is not performing,
+all these things will be checked,
+and then production will come.
+Along with it,
+both the governments have laid down the foundation,
+that both the governments will do,
+that AI will start integrating the AI,
+into their day-to-day application.
+Right?
+Meaning, again,
+some of the Indian government's own offices,
+banking system,
+defenses,
+electricity grids,
+India will incorporate that AI into their system,
+and Japan will incorporate the same AI into their system.
+Right?
+I want to tell you one thing,
+that if ever,
+war,
+the most,
+you can say,
+most,
+I am not getting that word,
+but the first thing to be hit,
+is dams and power grids.
+People actually try,
+let's say,
+there is a war in the army,
+but the war that is fought in the silent front,
+that is dams and power grids.
+I will cut the power grid,
+none of the bases belong,
+all the army bases,
+I will control the gate of the dams,
+I can make the army surrender within it,
+there is so much water in the dams,
+it can destroy the villages and cities.
+Right?
+So,
+there is a war on the front,
+but secretly,
+there is a war on the back end,
+in which power grid and dams are mainly attacked,
+the army is attacked.
+So, again,
+both the countries have a plan,
+that the AI developed,
+should integrate into these things,
+that is their power grid, defense,
+banking, dams, and all this.
+Right?
+So, this was all about the 16 India, Japan and Wilson.
+Anyone can go to any of these.
+They can,
+please ask.
+Anyone, if no, you all can write,
+so that we can proceed further.
+Okay, so shall we move further?
+Quick, I don't know, please.
+Are you all bored today?
+Today,
+all the kids are interacting less.
+What happened?
+Are you bored today?
+Okay,
+so,
+today,
+I will show you,
+how to make the army surrender,
+and how to make the army surrender,
+and how to make the army surrender,
+Okay,
+let's move forward.
+Let's move forward.
+Perfect.
+Okay,
+so,
+now,
+India is also planning,
+a brand new law,
+just for AI.
+Till now,
+for the last 2-2.5 years,
+Indian government was assuming,
+that the IT Act of 2000,
+that is sufficient for the AI.
+So,
+the IT Act of 2000,
+that is sufficient for the AI.
+But,
+recently,
+government have changed its mind.
+Government is saying,
+what we will do now,
+for India,
+for India's AI,
+a new law has been brought.
+So,
+Ministry of Electronics and Information Technology,
+that is MIT,
+they have,
+their basically,
+head,
+the minister,
+they have given statement,
+that they are planning a new law,
+for AI.
+Okay,
+now,
+the first question is,
+till now,
+government was saying,
+that IT Act of 2000 is right.
+Why this new law for AI?
+The reason is,
+deep fake cases are increasing.
+Manipulating someone's image.
+And,
+if you are following news,
+these deep fake cases,
+are being very,
+very popular,
+about,
+a particular segment,
+religion of the society.
+You open the news,
+that particular religion,
+is being targeted,
+very much,
+by females,
+using these deep fakes.
+And,
+this creates an unrest environment,
+in the whole country.
+Financial frauds are happening,
+using AI.
+What are scammers doing?
+AI is using voice,
+they are generating voice of your family members,
+and they are doing extortion from you.
+Okay,
+cyber threat is happening.
+In fact,
+we will read now,
+Jade Puffer is an recent cyber attack,
+which AI is not doing.
+AI has attacked and asked for ransom.
+Just imagine,
+how strong is this AI?
+We will discuss about this.
+Right?
+So,
+the government realized,
+that the old IT laws,
+are not to handle these things.
+Neither can they be handled,
+to handle these things.
+They are not made for these things.
+They are made for those things,
+which can't be thought.
+AI can think and work.
+The IT Act laws,
+they are not made for the things,
+which can be thought and worked.
+Right?
+So,
+then government decided,
+that what they will do now,
+they have written new laws.
+Okay?
+So,
+government said,
+that the laws which we will do,
+basically,
+all the AI,
+will be divided into three categories.
+Okay?
+And for every category,
+law,
+right?
+This is a practical thing too,
+and this is a very good decision,
+because every AI is not dangerous.
+One AI,
+which I have made on campusX website,
+which is answering your questions,
+based on my lecture,
+is not dangerous.
+Zometo has made their own AI,
+that is not dangerous.
+Amazon has its own AI,
+which helps you in selecting a dress,
+that is not dangerous,
+which is called Ruffles AI.
+Right?
+So, these are not dangerous.
+So, every AI,
+you can't see it with the same view.
+You will have to develop different perspectives,
+to view different AI.
+Right?
+So, what Indian government is doing,
+is dividing AI into three categories.
+First category is,
+Low Risk AI.
+This is the AI,
+which is basically basic AI tools,
+like chatbots,
+spam filters,
+AI is helping you to write letters,
+this is Green,
+Low Risk AI,
+this is Green AI.
+Right?
+There will be very few rules for these AI.
+Okay?
+Anyone can make these AI,
+and use them,
+without much of the government's influence.
+Right?
+This will be the first category,
+that is, Low Risk AI.
+Second category,
+that will be High Risk AI.
+Okay?
+High Risk AI basically,
+AI is the AI,
+which is dealing with particular categories,
+like healthcare,
+disease diagnosis,
+banking,
+hiring,
+any such AI,
+which is running a particular segment,
+which is running the entire production,
+this is very important for human life,
+which is dealing with those segments,
+this AI,
+this category is for those AI.
+Okay?
+You think,
+healthcare has AI,
+its proper diagnosis is necessary,
+banking has AI,
+it is necessary to maintain it properly,
+and diagnose it.
+Okay?
+So,
+this High Risk AI,
+the yellow light AI,
+is very strict for government AI.
+Any AI will be made,
+before it is released,
+it will have high-end testing,
+that is,
+that AI will be tested multiple times,
+it will be seen,
+there is no bias against any particular religion,
+gender, community, caste,
+right?
+The norms are following,
+whether it is working properly or not,
+and government auditors verify these things,
+they should check the whole code,
+right?
+This is the second category,
+the AI here is risky,
+but that risk will be properly monitored,
+analyzed,
+then that AI will be released.
+Third category is unacceptable risk AI,
+which is red light AI.
+Okay?
+This AI is basically,
+the human rights and privacy,
+go against it.
+Okay?
+Like,
+AI which is scanning human data,
+like,
+I was in Asur,
+AI is made,
+it basically tracks human data,
+every movement,
+and makes predictions based on it.
+Right?
+So,
+this type of AI development is unacceptable,
+and government won't promote any kind of this type of thing.
+Government will not promote this type of AI at all.
+Okay?
+So,
+if the government divides the whole AI into three categories,
+and for these three categories,
+different laws will be made.
+Right?
+Along with that,
+government will always have an emergency power,
+will switch,
+means,
+government can stop any AI in mint,
+or it can be declared illegal.
+Like,
+the power of emergency is with the government,
+government is second,
+it can snatch away all your basics and fundamental rights.
+Right?
+That is the emergency power.
+I mean,
+national emergency,
+state emergency.
+Right?
+So,
+such emergency power will also be related to AI,
+with the government.
+Wherever the government feels,
+this AI is not worth,
+this AI should not move forward,
+there should not be further discussions on this AI,
+this AI will not work,
+then government will close that AI at the same time.
+At the same time,
+that AI will be shut down.
+That AI won't work.
+Right?
+Along with that,
+now,
+now see,
+everything looks scary from above.
+So,
+to balance this scary thing,
+now recently,
+that is an interesting thing,
+Matti and Niti Ayog have launched a giant festival,
+that is,
+AI Impact Festival 2026.
+Right?
+This is a nationwide competition for school students,
+college students,
+teachers and young start-ups.
+Now,
+what is the goal of this AI?
+The goal of this AI is that,
+sorry,
+the goal of this competition is that,
+you develop such AI,
+which actually solves some problems,
+in poor or rural communities.
+Like,
+building AI that helps blind students to read.
+What a revolutionary AI is this.
+Right?
+Building an AI that helps farmers know exactly where it will be.
+Again,
+that is a revolutionary AI.
+Building an AI that translates medical reports into local village lines.
+So,
+what is this revolutionary AI?
+That you should not have such an AI system.
+Okay?
+Whatever project the government likes,
+the government will fund those projects.
+Okay?
+Along with that,
+send top engineers to mentor those projects.
+Okay?
+Right?
+So,
+there is a festival going on ahead,
+and its last deadline is again,
+I guess,
+15th of June of the submission.
+I will share the link with you.
+You must enroll in this festival.
+This is the URL,
+https://india-aimpecfest.aiforall.in
+This is the link.
+You just go here and register yourself.
+Okay?
+Right?
+And this submission data,
+that is 15th of July, 2026.
+If you have any idea,
+do present.
+Okay?
+Intel is sponsoring it.
+Intel is a support partner here.
+If you like the idea,
+then engineers from Intel will come and help you
+to develop core,
+develop the final product of it.
+Okay?
+There are multiple categories here.
+You can see four categories here.
+According to your category,
+there are enrollments in this.
+Right?
+So, if you have an idea,
+do go for it.
+Okay?
+Everyone here with India take on the new AI law
+or India decision to make the new AI law.
+Here, anyone wants to say something?
+Anyone wants to say something?
+Please.
+Or anyone wants to say something?
+That we can discuss.
+Perfect.
+Okay.
+Let's move ahead.
+India AI hardware.
+I don't know why I am being fascinated about hardware,
+but I am personally feeling that if I,
+as in India,
+if I win the hardware race,
+then I win a lot.
+Okay?
+India is working on it somewhere.
+Meta and Reliance have made up their entire
+where Reliance will establish a giant data center for Meta in Gujarat.
+Okay?
+Let's discuss this news.
+It is very interesting news.
+It has a lot of benefits to give to India.
+Okay?
+So, two of the biggest companies are Mukesh Ambani Reliance Industries
+and Mark Zuckerberg Meta.
+These both companies have tied up
+and Reliance Industries in Gujarat's Jamnagar
+will set up a giant AI data center for Meta.
+Okay?
+Right?
+And this Meta's first ever data center will be NID.
+Now, why is this such a big deal?
+First of all,
+this data center is massive 168 megawatts.
+That means, to run this data center,
+you will need so much energy that the energy
+can run the entire Chandigarh.
+So much energy is needed to run this small data center.
+Okay?
+The entire data center will be based on 100% green energy.
+Means, to run this data center,
+whatever energy and electricity is needed,
+it will be completely clean and renewable energy.
+Means, Reliance is trying to generate all the energy
+using solar and wind energy.
+Solar and wind energy.
+Apart from this, we don't generate energy with any other method.
+Okay?
+Along with that, the water used for cooling here
+is sea water.
+Okay?
+Generally, whatever is fresh water, drinking water,
+is used for cleaning.
+But here, the Reliance, what it will do,
+it will use sea water and desalinate sea water first.
+Means, it will remove salt content from it.
+And after removing salt content,
+what it will do, it will use that water
+to cool the AI data centers.
+Okay?
+So, this is a very strategic move, I felt.
+Okay, I will give you all a homework.
+You must work on this.
+You will get a lot of understanding.
+Why can't we use, there are three questions.
+Why can't we use sea water to cool down the AI data centers,
+the AI hardware?
+Why is companies not setting up data centers below the sea?
+Why don't they put data centers in the sea?
+And why companies are not setting up data centers in space?
+Don't consider the cost factor.
+Do research apart from this.
+You will get a lot of information about data centers.
+Okay?
+China was doing it but China stopped it.
+China, in fact, Microsoft was doing it,
+it put its data center in the sea.
+But again, after two years, they have to stop that program.
+There were reasons for that.
+Let's explore it once.
+This is a reason, but there is a bigger reason than this.
+Okay, I will tell you about sea water.
+Updates are very difficult.
+Okay, updating under the sea water is very difficult.
+Very difficult.
+Corrosion, wires are cutting,
+let's handle all these once, but data centers need to be updated.
+Updating is very difficult.
+This is the reason why Microsoft made it a data center.
+It put it in the sea, operated for two years,
+and after a while, when the time came to update,
+their cost increased a lot.
+They have to shut that data center.
+Okay, let's explore it once for more reasons.
+How is AI data center different from cloud data center?
+It is the same.
+Look, data center is something where your data is,
+where processing is happening.
+Now that processing is related to AI,
+so AI data center is done.
+Now that processing is of some cloud service,
+so cloud data center is done.
+Data center is same.
+Means data center is just a term.
+And what is it used for?
+It will be different after that term.
+Okay, right?
+Okay, now let's move ahead.
+Now what will happen is,
+as soon as this data center is made,
+what will matter is that your data,
+most of the data will be kept in India.
+Means the India AI users,
+they can get huge boost.
+This will actually act as a huge boost to India
+digital infrastructure.
+I'm sorry guys, I don't know why I'm starting to cough.
+And along with that, the Indian audience,
+it will benefit a lot.
+Okay, how?
+Now I will tell you,
+there are a lot of businesses in India
+that are running on the channels of WhatsApp and Meta.
+Like WhatsApp business, Instagram business,
+which use their clothes, food services to sell them all.
+Right?
+If Meta's data centers come to India,
+so the Indian public will get the AI first,
+it will get it at a very high rate.
+Along with that, the inference speed will be very high.
+Along with that, Meta can then develop customized agents
+and customized products that are running on the Indian data set
+for the Indian audience.
+Again, this is a huge benefit.
+If this data center is made,
+again this will open an ample amount of opportunities for Indians.
+Construction and green energy workers will have a lot of opportunities.
+The green energy services like Gantry,
+Varin solar, Varin energies, NTPC green,
+I'm sorry guys.
+They will have a lot of projects.
+Along with that, the tech professionals like network engineers,
+AI maintenance experts, cyber security analysts,
+their jobs are also open in India.
+Okay, so the hardware,
+which is the hardware push India,
+which is being collaborated between Meta and Reliance.
+Okay, that is a very revolutionary, I think.
+Now I don't know to what extent this is given,
+whether the deal is completed or not.
+But the claims that are being made at the initial point
+that are looking very revolutionary.
+Okay, again a very important aspect.
+That is from July 15 to July 11,
+the IT Minister of Andhra Pradesh, Nara Lokesh,
+he went to Seoul, South Korea,
+and there he talked to the top tech giants like Samsung, LG,
+and he has requested them to come to Andhra Pradesh
+and build the AI hardware architecture over there.
+There the AI hardware will be built.
+Right.
+Nara Lokesh suggested that he gave an offer
+that you should build a full stack AI system there.
+Means you should build AI server manufacturing there.
+The servers that are being made,
+which were still being made in Taiwan and China,
+the Andhra Pradesh government is asking Samsung
+that what you should do to make those servers,
+open factories there.
+Go to Andhra Pradesh.
+Okay.
+Along with that,
+Andhra Pradesh government is asking these companies
+to open server refurbishment hub.
+Actually, what happens is that the computers,
+the data chips,
+whatever chips you have,
+they get old.
+They get old with the tank.
+Right.
+So what is done with them is refurbished.
+They are brought,
+repaired,
+upgraded and used again.
+Again, this is a very big business.
+So Andhra Pradesh government is asking that
+what you should do
+that this refurbished hub is there.
+You should open this refurbished hub in Andhra Pradesh.
+Okay.
+Along with that,
+Andhra Pradesh government is asking that
+your display fab, screens,
+should be installed in Andhra Pradesh factory.
+Right.
+Right.
+Now again, AI has to even if I AI has to work,
+it needs some input.
+So special type of screens are being issued.
+Okay.
+Your Meta glasses are installed,
+a different screen comes.
+Okay.
+Your AI glasses are installed,
+a different screen comes.
+So especially type of screen,
+Andhra Pradesh government is asking
+that you should also install that screen
+in Andhra Pradesh.
+Okay.
+Along with that,
+semiconductor testing.
+You should also do semiconductor testing
+of OS 80,
+which is semiconductor testing.
+Don't do this outside.
+So they are actually asking that
+the whole stack of the whole stack basically means
+from start to finish,
+everything related to AI,
+whatever things have to happen,
+you should do everything in Andhra Pradesh.
+From making the server,
+if the server is getting damaged,
+then you should bring it back,
+from fixing it,
+from making the server screens,
+from the semiconductor in the server,
+from its testing,
+you should complete multiple tasks
+in Andhra Pradesh.
+Right.
+You should complete it in Andhra Pradesh.
+Okay.
+And in return,
+Andhra Pradesh government has promised
+to Samsung that they will guarantee them
+green energy,
+fast track licenses without any delays
+and ready to use industrial.
+Means,
+they are saying to Samsung that
+we are very much smooth to establish all this for you.
+Okay.
+Clear this to everyone.
+What are the component of full stack?
+We have discussed this.
+How is data center on C versus under C different?
+Look, on C means basically,
+you can see the data center of C bed above C.
+Under the C means,
+make a data center on the floor of C.
+This is the difference.
+It's simply that the data center,
+the chips are full of stack,
+it is a machine and where is it going?
+On C means you see floating.
+Under the C means,
+it goes to the depth of C and stores there.
+So, it goes to the depth and keeps it.
+C bed.
+Okay.
+In USA data center,
+built in sky and moon.
+What is your experience using these data centers?
+Built in sky and moon.
+USA data center is built on sky and moon.
+I am not aware.
+In fact,
+I read the recent news that US people are basically
+revolting because US government has given a lot of
+barren land to companies to build data centers.
+US is not building data center in sky and moon.
+This is prototype.
+It is being thought that it should be built in space.
+It is not successful till now.
+This is just a prototype.
+This is a thought.
+If this is success,
+then it is a great news.
+It is not possible to build data centers in space now.
+We think that there is vacuum in space.
+It will get cold.
+There is solar for electricity.
+Everything is there.
+But again, space has its own problem.
+There is a speed to cool the data center.
+The speed of space is 90% slower than the speed
+that is required to cool the data centers.
+This is the reason that it is not possible to build data centers
+in space.
+Cost is a factor.
+If I side with it,
+then it is okay.
+Companies are ready to pay the cost.
+Still not possible.
+You will stop the data center in space.
+The speed at which space is cooling the data center,
+that is 90% slower than the speed required to cool the data center.
+Data centers are not possible in space.
+That is just a prototype.
+Clear.
+Tripinder, is this clear?
+Everyone is clear that we have not yet
+Everyone is clear that we have not yet read.
+Okay.
+Let's move ahead.
+That is startup ecosystem.
+India's startup ecosystem.
+What I mean by that,
+that startups are building AI that is not just simply answering
+the question,
+but they are moving into the agentic frame.
+Means such AI is building,
+which can actually do something,
+which can interact with the physical system and do something.
+Okay, actually, Google has just come.
+Right.
+Okay, so Google has officially,
+which was their first AI cohort program,
+where they are helping to fund startups.
+Out of 2500 applicants,
+Google has selected 20 highly specialized Indian startups.
+And now Google will help them to develop their chicken.
+Now, what kind of startup are you thinking about?
+Court AI.
+Which is an AI that basically automates clerical tasks.
+Because of which the burden system of the court is sorted.
+Right.
+Alchemist.
+This is basically an end-to-end radiological and medical
+scanning process.
+It will optimize 70%
+Proxy.
+This is basically an AI powered system
+which makes variables for industrial workers to ensure their safety.
+Again, fistel and assurance.
+Living, leveraging AI for climate, tech and environment residents.
+So this is basically the AI,
+which is basically solving day-to-day problems.
+And this AI, the companies that will be selected here,
+are such companies that actually try to develop something at ground level.
+Along with that, very important thing.
+If we are talking about startup,
+let's talk about Sarvam.
+Chicken.
+Sarvam AI has opened multiple hiring.
+And the worst hiring among them is 100 of FDE.
+How many of you have heard about FDE?
+That is forward deployed engineers.
+Yes or no?
+Okay, I'll explain.
+FDE is basically a person who comes to you and
+enables your system to AI.
+Means, let's say I want to use Entropic,
+but I don't know how to enable the system of campus X to AI.
+So what will Entropic do?
+It will send its own person to you.
+That person will come to you and understand your whole system.
+And then it will enable the entire system of Entropic to AI.
+Entropic AI will enter the system.
+You don't have to worry.
+You tell Entropic that I will use your AI and handle my system.
+Entropic will come to your house.
+That is the role of FDE.
+Forward deployed engine.
+Right.
+And this role keeps on increasing.
+Because everyone wants AI use,
+but nobody knows how to use AI in the current system.
+SBI is using the system from the past 20 years.
+Same system is being used.
+SBI will not mitigate so quickly that it is a new system.
+Better is that we come to their system and change it.
+Their system is made in this way that the system is the same,
+AI enabled.
+That is the role of FDE.
+So this job role is opening up a lot.
+In fact, there will be a video of campus X on this, full scale,
+in which it will be explained what is FDE, what work is done,
+how it works.
+I am just telling you in short.
+Instead of FDs,
+Sarvam is hiring across Bangalore, Delhi, Mumbai in location.
+These FDs will basically work with companies like SBI line,
+Tata Capital, CRED IDFC, First Bank, LIC, Access Bank.
+And these FDs will go to those companies and understand their system
+and mitigate or transfer the entire system to AI system.
+And the companies do not have any friction face.
+This is FD.
+This is basically a kind of a mitigator.
+That your existing system is modified,
+you put it in the Gaffar market and convert your car from base model to top model.
+This is this person.
+Okay.
+Tripinder salary, they have wanted disclosed yet,
+but I am assuming easily 30 to 35 LP.
+That is my assumption.
+The job description is not written in salary.
+Why enforcers don't have FD?
+Again, enforcers can find this out.
+You give us FD.
+But again, I am take mark my words mark today's date.
+So, after one and a half year,
+Tata PCS, Tata Consulting Service will hire for FD,
+Ascension 4 will hire for FD,
+Dualight has started hiring FDs.
+Infosys will hire for FDs.
+All the top consulting firms, EY will hire for FDs.
+And they will hire for sure.
+You go to Dualight's career page,
+go to the engineering page and see,
+they are saying we provide FDs and FDs are hiring.
+So this role is gaining the ladder.
+And it is not that FD needs experience.
+In FD, you need to be of every level.
+FD won't be a person who has experience.
+FD will be a person who has business knowledge.
+FD can be a person who has business knowledge
+and little technical expertise.
+FD can be a person who is very expert in a particular field.
+Like it is very good to make a rag,
+AI agent is very good,
+memory management is very good.
+FD can be fresher and experienced person.
+But it will be over the time.
+Currently, the openings of FDs are of experienced persons.
+It is for experienced persons only.
+Right?
+Chicken, this is the reason.
+Now, FD can't be applied for Tanyal.
+Over the time, when FD will start to burst,
+freshers will also be approached for FDs for sure.
+Means, if you are in your B.Tech's second year,
+then by the time you reach your fourth year,
+there is high chance that companies will hire you for FDs.
+For sure.
+Software companies are not that terrible.
+Who told you that software companies are that?
+They are working, they are revolutionizing themselves
+or they are just changing their strategies.
+They are not that.
+Don't believe news.
+Look for their stocks, look for their projects,
+look for their clients, look for their market values.
+News manipulates.
+Right?
+Go and check the root level.
+Many at the time say that software companies are dead.
+Software companies only.
+News is only made up of software companies.
+So, once you go to the root level,
+you check that are they actually dead?
+As much as my analysis is, they are not dead.
+Yes, they have gone down, but they are not dead.
+Going down doesn't mean they are dead.
+They are working, they are revolutionizing themselves,
+changing their strategies, changing their tactics.
+But they are into down.
+Clear?
+No one has ever been down to this point.
+So, this was all about India's AI tech
+which has been running in India for the last few days.
+No one has ever had any doubt about this topic.
+Anyone.
+Feel free to ask.
+For any discussion.
+If no, you all can write down and we can move forward.
+Is my voice clear?
+Okay.
+Varun, please check your network once.
+Okay.
+Now let's talk about loop engineering.
+I was actually planning to discuss it once in detail.
+But we have a loop engineering session tomorrow.
+So, please go and see it once.
+Okay.
+Here we will discuss it from the perspective of viewers.
+Recently, loop engineering is becoming very famous.
+Andrew NJ, one of the finest person in the AI field.
+He is the co-founder of your course.
+He is one of the top engineers of,
+he was one of the top engineers of deep mind.
+So, he said that,
+Actually, he basically wrote a blog where he has told loop engineering
+how you can use it in software development.
+Okay.
+Along with that, Boris Sherney,
+who is basically the person who made the cloud code.
+He said, I don't prompt my LLM anymore.
+I just form the loop.
+Lang chain, Lang graph, Lang Smith,
+like big frameworks,
+started writing blogs on loop engineering.
+Okay.
+So, loop engineering is running at a high level.
+Okay.
+Now, what is loop engineering?
+The one who attended the session yesterday,
+he told me.
+Now, don't say that the session itself was not attended.
+Someone must have gone.
+Loop engineering is done.
+Come on quickly.
+What an answer.
+Dropped it.
+Did someone attend the complete?
+Quick answer or no?
+No one did.
+Okay.
+No problem.
+I will definitely go and see that session once.
+You will get to learn a lot from me.
+Right.
+Exactly.
+Perfect.
+Look,
+Loop engineering is done.
+Okay.
+Perfect.
+Look,
+Loop engineering is basically creating a loop.
+Look, what do you do to LLM?
+You give prompt,
+give LLM output.
+Loop engineering is not like that.
+What do you do in loop engineering?
+Give an AI a goal.
+And tell the AI to keep achieving this goal
+and the AI keeps running in the loop
+until this goal is achieved.
+That is loop engineering.
+Okay.
+You give the AI a goal.
+AI keeps running in the loop to achieve that goal.
+It will keep running in the loop,
+it will keep running in the loop,
+it will keep running until that goal is achieved.
+Now while working in the loop,
+AI will write the prompt for itself.
+It will judge its own prompt,
+the output of the prompt itself.
+It will write the new prompt on the basis of that output itself.
+That means it is working autonomously in the loop.
+So your work,
+it will write the prompt.
+That work is not there.
+Right.
+AI writes the prompt for itself and keeps working in the loop.
+Okay.
+I will give you a small example
+which Rupinder also used yesterday.
+Let's say I am Lang chain.
+Forget Lang chain,
+I am a product company.
+Okay.
+I am a product company.
+Okay.
+What did I do?
+A product.
+This is my team that is making a product
+and this is my team that is documentation.
+This team has made a product and launched it.
+After three days of that,
+the documentation is uploaded.
+That was a big friction.
+People don't know.
+Okay.
+So now what if I put it on the loop?
+As soon as the code will be updated here,
+my product will be updated,
+automatically document will be updated at that time.
+That is looping.
+I am not doing it manually.
+I am not writing the prompt.
+I am seeing it.
+Look, I am seeing it myself.
+The loop is going on.
+It is checking.
+The code has been updated.
+It has been updated.
+Update the document.
+The code has been updated.
+Update the document.
+The code has been updated.
+Update the document.
+This loop is going on.
+It is going on.
+It is going on.
+This is looping.
+Okay.
+That you are a thing,
+a goal,
+on the goal,
+if you iterate,
+then multiple times,
+alternate and unless that goal is complete.
+Okay.
+Now let's discuss that the loop engine
+where you keep running the loop,
+what is that?
+Particularly,
+the loop engine is a type of harness.
+It is a kind of harness.
+Right.
+Which you make around AI.
+There is a harness which you made around AI
+and AI uses this harness to run on the loop.
+Okay.
+Now let's discuss some core components of this harness.
+First of all,
+there are automatic triggers.
+What does automatic triggers mean?
+Loop automatically triggers itself.
+You don't have to manually trigger.
+Like we gave the previous example,
+as soon as the documentation changes,
+sorry,
+as soon as the code changes,
+the documentation changes.
+That is automatic trigger.
+That the trigger,
+the loop,
+automatically runs automatically.
+No one has to start it
+or no one has to stop.
+It is running automatically.
+Okay.
+So in your loop engineering,
+there is one harness,
+automatic triggers,
+you have to set up triggers.
+Along with that,
+there are real world connectors.
+Yes,
+you can say real world tools.
+We all know that AI is a powerful brain,
+but AI cannot do its own work.
+It needs tools to work.
+So the harness you create,
+basically there are many tools in it
+with which AI automatically handles all the work for you.
+Like one tool is to write a prompt,
+another tool is to analyze that prompt,
+another tool is to read it in your code,
+another tool is to update the document.
+So multiple tools are here.
+Okay.
+AI,
+sorry,
+the main aspect of loop engineering is
+dual agent system,
+that is,
+maker and checker.
+In loop engineering,
+there are always two AI agents in your house.
+What will one AI agent be doing?
+One AI agent is basically tasking.
+And the second AI agent will be only for checking.
+Who comes in between and checks the task AI agent.
+Okay.
+Actually,
+if I tell the same AI agent to check his task,
+then there is a high probability
+that he will be relaxed for his work.
+That I am doing a good job.
+Right.
+But it's not that.
+Many at the time AI can do a bad job.
+But if you tell the AI agent to analyze himself,
+then AI will say,
+most of the time,
+you are doing a good job.
+So generally,
+AI uses that.
+So to achieve one AI task,
+one AI checks whether that task has been achieved or not.
+Check it.
+Okay.
+You understand it like this.
+Who traveled from state roadways?
+How many people traveled from state roadways?
+The state-run roadways are.
+Quick or no.
+So if you traveled from state-run roadways,
+then what do you do?
+The conductor gives the ticket.
+And when you travel,
+if you travel 10 times,
+then sometimes you get a checker in between,
+who actually stops the bus and checks
+whether you have taken the ticket or not.
+Do you agree with all of them?
+Right.
+So this is the work of AI agent.
+The main task is someone else is doing.
+If I tell this conductor to check whether the ticket was given or not,
+then he will say,
+I have given everyone a ticket.
+He will not agree.
+So this is the same thing here.
+So the conductor is actually doing the task.
+And in between,
+the checker,
+who is bigger than the conductor,
+who stops the bus somewhere and checks for 5-10 minutes
+whether everyone has a ticket or not.
+If no one has a ticket,
+then the conductor also gets a part.
+And whoever has not taken the ticket,
+it is not required.
+Checker.
+Right.
+So what is this?
+This is also a kind of dual agent system
+where one is doing one work and the other is checking.
+So loop engineering is your dual agent system.
+Okay.
+A car that runs on two wheels.
+Your AI does not work here.
+Right.
+In loop engineering,
+you have to make long term memories here.
+Checker.
+So that your long,
+big context can be properly stored.
+Okay.
+You have to keep strict conditioning.
+Because you see the loop runs from the trigger.
+And the triggers turn off the loop.
+So you have to write the proper way of conditioning.
+How will this trigger work?
+How will this trigger stop?
+When will the loop run?
+When will it stop?
+If there is a problem in the loop,
+how will it be handled?
+How will it be managed?
+All the things you discuss here are mentioned.
+And you have to do it.
+For sure.
+Right.
+So these are some of the components
+that are combined to make a loop or loop engineering.
+Checker.
+Now let's discuss.
+Potential of loop engineering.
+What can be used in loop engineering?
+And what is its potential?
+The first potential is
+asynchronous sleep working.
+You put the loop and go to sleep.
+No need to take tension.
+It will keep working.
+Just like auto research,
+which we have read.
+You can consider auto research
+as some sort of loop engineering.
+It is not exact.
+Some sort of loop engineering.
+Because auto research had a single engine.
+Loop engineering has a double engine.
+So there is no exact loop engineering.
+But I will say that it is not at all different from loop engineering.
+Some sort of.
+Loop engineering 10-20 percent.
+You can say.
+Auto research.
+Checker.
+So the biggest benefit of loop engineering is
+asynchronous sleep working.
+You set your task, fix the triggers.
+AI automatically does all your work for you.
+You don't need to take tension.
+The main point is shifting human roles from typist to manager.
+Now you won't be responsible for reading the code and uploading the documentation.
+You will be responsible for how to improve the feedback that is coming from the documentation.
+So your manual task is over.
+But your cognitive task.
+I am sorry.
+Save the actual revolution that creates.
+And that is the only thing that you have to do as an agent.
+Save that.
+And that is what gives you an edge over there.
+If you are still dependent on just manual tasks,
+you are working manually, there is a high probability you will be replaced by it.
+But if you are in such work where you are using your mind,
+using your mind processing, AI is hard to replace.
+AI will, for AI it will be very difficult to replace.
+So the manual role, manual job that is being shifted to,
+that is being erected, erected and managers role over there.
+Chicken.
+Along with that, loop engineering can handle massive complexity.
+Now you must have seen that I have a massive task.
+To achieve that massive task, 50 steps.
+If I write 50 steps of 50 steps in the prompt,
+then LLM gets confused.
+It will follow the 5-10 steps properly.
+It starts mixing up in the next step.
+Right.
+So, if you are doing loop engineering,
+explain loop engineering as a task.
+Loop engineering first achieves one task,
+then writes the prompt for the second task itself.
+It will achieve the second task,
+and write the prompt for the third task itself.
+And it is going on in the loop,
+until 50 steps are achieved.
+So the massive complexity that you could not do in one run,
+now you can do it in one run.
+Right.
+Along with that,
+small scaling, small team.
+Businesses will start,
+which can work on small teams.
+Why?
+Because most of the task will be done through the loop.
+So these were some of the potentials of loop engineering.
+Now let's see the risk and hidden dangers regarding loop engineering.
+The biggest risk and danger is run away cost.
+How much will it cost to run it?
+Because it is running on the loop, I have given the target.
+Now to give that target,
+step one to step two,
+if there is an increment of 0.2%
+and for that 0.2% increment,
+LLM has used 10,000 tokens,
+I am at loss.
+I have given LLM only the target.
+How to achieve that target is LLM's own thinking.
+So in this thing, LLM can use a lot of tokens.
+Can use a lot of tokens from LLM.
+Because of which, what will happen?
+Unwanted cost can run.
+This is a very big challenge.
+Okay, along with that, a very big challenge that is reviewer bottle.
+Again, the work that AI has done,
+it cannot be trusted fully.
+Manual intervention is needed
+and manual intervention is suggested.
+If AI has written 100,000 lines of 10,000 lines of code,
+AI will do it in an hour.
+To understand, read, and see the implementation of humans,
+it takes time.
+So again, reviewer bottle is necessary.
+And you reviewer bottle has a big problem here.
+That review is generated, but how to review?
+We do not have so much human capacity.
+No, along with that, a very big problem is coming,
+that is cognitive surrender.
+If AI starts working in the loop,
+then slowly, the work that you used to do,
+you will forget to do that work.
+And now you can never replace AI.
+AI has taken your job.
+You must have observed that if you are into the AI world,
+how many of you can feel this,
+that vocabulary has become very bad.
+I can personally feel this.
+My vocabulary has become very bad.
+Why? Even if you want to write a small mail,
+my grammar has become very bad.
+Because even if you want to write a small mail,
+I go to AI.
+Even if I want to write a small draft,
+I go to AI.
+Even if I want to fix the WhatsApp message,
+I go to AI.
+What is happening?
+I have literally forgotten the rules of ANDA.
+I have forgotten the rules of TENSES.
+Generally, what we do is,
+I have written a mail, written by AI,
+I have written the four lines above the mail,
+yes, it looks right, I have done the mail.
+This is what we all do.
+Your cognitive power is surrendering.
+Spelling is getting worst.
+Exactly.
+I mean literally,
+my spelling is like my WhatsApp typing.
+Right?
+So this is happening.
+Our cognitive surrender is happening.
+But if this is going on literally,
+we can never replace AI.
+You will become addicted to AI.
+They are putting addiction.
+Right?
+Cognitive surrender of writing code has happened.
+That is the point.
+I simply forgot to write a Python function.
+That is,
+I mean, what is the Python function of?
+Just print a palindrome number.
+Printing a palindrome number.
+I guess you all are at that level
+that you can do this problem in a jiffy.
+You could have done it.
+The question is that,
+you could have done it before AI came.
+Now,
+I guess logic will not be able to be made either.
+I have not entered.
+It will take some time to make logic.
+This problem is going on.
+Our cognitive power is getting low.
+Okay.
+I literally do not remember any syntax of anyone.
+When I was in the AI journey,
+when I was entering,
+it was about 2022,
+chat jpt came.
+I remember the syntax.
+I do not remember any functions of Python today.
+Right?
+I still have to be small in the pd.data frame.
+I have memorized that thing.
+That is the type of memorization.
+Today, if I had learned data science,
+I would not have remembered this thing.
+And d and f should be small.
+Which pd.data frame we write now.
+Right?
+So this is the reason our cognitive surrender is happening.
+Because of AI, if loop engineering comes,
+then it will be a problem.
+Okay.
+So walk on your cognitive thinking.
+I will not tell you.
+I would suggest walk on your cognitive thinking.
+Walk on your cognitive thinking as much as you can.
+Means this mind should keep on working.
+And the best way for this,
+which I think is,
+Consumeless.
+Consumption of the mind is less.
+What do people do?
+Information is picked up from here.
+Information is picked up from here.
+Information is picked up from here.
+A lot of information has come.
+Mind has only been learning there.
+It has not done any processing.
+Mark my word.
+Try to read 10 articles on the same topic.
+And see your cognitive skill.
+Read two articles on the same topic.
+And the time that the other 8 articles were taking to read,
+that time was used only in those two articles
+that were read about thinking about it.
+You will see the difference.
+We generally do this.
+I personally do this.
+I never overconsume.
+I do not consume much.
+I will consume limited things.
+And I overthink on that.
+This is the reason I have somehow
+little bit maintained my cognitive ability.
+Do try this once.
+You will see the difference.
+Do not consume more.
+Think about it multiple times about how much you have consumed.
+New dimensions come out.
+You all have felt that I miss.
+Means you must have felt this in life at some point.
+Yes or no?
+That the consumption is less,
+but whatever you consume,
+think a lot about it and new directions come out.
+So if you are doing this daily,
+means make it an exercise.
+If you are going to gym,
+then start being a fitness freak,
+mental freak, because this is the time.
+Right.
+Okay.
+Along with that,
+we have another problem that is security vulnerabilities.
+Let's say I told AI to fetch data from the web.
+Her to arm.
+Data is being fetched from the web.
+Loot is going on in her to arm.
+Okay.
+Now, let's say someone has put my case content on the web.
+He has also fetched it and he has hanged my data system.
+So security vulnerabilities are again a problem.
+Right.
+So these are some problems that are in the field of loop engineering.
+Okay.
+Now let's talk about NJ Entries.
+Who talked about loop engineering framework.
+What did they talk about?
+They said that the future is not about writing the perfect prompt.
+He said that writing a prompt may be not a skill in the future.
+But making a loop will definitely be a skill in the future.
+He said that if you are working in software development,
+then make three loops.
+Don't work on one loop.
+Work in three steps.
+The first step will be fast.
+Where you will give tasks to AI,
+AI will achieve those tasks.
+You gave tasks to AI,
+AI is writing code for that task,
+testing, finding errors, fixing its mistakes.
+And over and over this thing is being repeated quickly.
+Right.
+This is the first step.
+Fast loop is given by NJ Entries.
+Okay.
+Second step he said is medium loop.
+Where the output of the fast loop is handed over to the human developer.
+Human sees the big picture of that loop.
+Okay.
+And sees that yes,
+the code is running, testing is happening.
+Exactly as it should be.
+The direction and the theme that was needed will be followed.
+Okay.
+And then what does the human do?
+It approves that code.
+The human approves that code.
+And that code will be used in further development, deployment.
+And then comes the third step that is slow loop.
+Real user tests the code more.
+And the feedback that comes from the real user,
+you manually integrate it in the software.
+And then you grow your software over time.
+So NJ Entries basically told these three steps.
+Software development.
+Okay.
+So Twitter, Reddit, and all are going very high.
+NJ Entries is saying that loop engineering is over, prompt engineering,
+AI's job is over, software development is over.
+No.
+Now once NJ Entries read the prompt.
+Not prompt, sorry, post-quantum.
+He is saying prompt engineering can be,
+can exist in future.
+About the future,
+why?
+It will not exist in the future.
+Again, he is not sure about that.
+He is saying maybe, don't do it in the future.
+He is not saying that AI will take your job.
+He has not said that anywhere.
+He is saying that don't work on the harness.
+He is not saying don't work on the harness.
+Sit down.
+Second and third loop.
+66% of this, of his entire software journey,
+is in the requirement of human.
+Okay. So loop engineering basically hack.
+Don't fear about.
+Loop engineering is just an AI assistant for.
+It is not replacing you.
+Understand this thing.
+It is basically helping you.
+It is assisting you.
+It is not replacing you.
+It is meant to assist you.
+It is not made for your replacement.
+Your manual task is over.
+Managerial task is over.
+Where you were able to deliver one project,
+in one week you will deliver two.
+The autonomous boring task is done by AI.
+By loop.
+Right.
+I personally believe this is the main thing that is,
+that human is not willing to change.
+Let's say I could deliver a course in two months.
+And AI came, I can deliver the same course in one month.
+My mental thinking is the same.
+My mental planning is the same.
+That I will deliver in two months.
+I will do more rest.
+Agree or no?
+Yes or no?
+This is all that works?
+AI came for your health.
+It came as your assistant.
+It came to increase your productivity.
+By using it, increase productivity.
+But I have seen this.
+In multiple working professionals,
+AI is increasing their productivity,
+so they are going more in their rest.
+It's not that they are working more.
+My simple thing is,
+my research task will be done by a research agent.
+It will take four days.
+Okay, my as an educator,
+our job is generally calm.
+But generally time consuming is to do research.
+Where I had to go manually and do research,
+I used a platform like Parallel AI
+and did the full research there.
+I have four days left.
+Now those four days,
+where I was able to do research,
+after doing research in those four days,
+I can prepare the content and record it.
+But what people are generally doing,
+four days of research in one day.
+Now they are taking four days to read that research.
+Because it takes four days to do research.
+Generally, in working professionals,
+I have seen this.
+I might be wrong.
+Maybe I have met very wrong people
+and I have a very wrong perception.
+I might be wrong.
+And I am glad I should be wrong.
+But if you have this perception,
+don't go with this.
+This is not what AI is made.
+Yes, AI is making your work easy.
+It is making your work-life balance easier.
+It's not that we are just getting busy,
+not being strategic.
+There is a difference between being busy and being strategic.
+You think yourself,
+four days of research in one day,
+I am putting four days to read it.
+How am I reading?
+One day I did research,
+today I read for two hours,
+slept for two hours, played for one hour.
+My day is over.
+Next day came,
+read for two hours,
+slept for two hours again,
+played for two hours again,
+played for one hour again,
+and then scrolled.
+I am just being busy.
+I am not able to give time to my family,
+personal hobby,
+or anything else.
+I am just being busy.
+I am not being strategic.
+It's better to complete the two hours I do every day in one day.
+I will enjoy the remaining two days and then one day,
+I will be more productive.
+So, I have two days left,
+and my work-life balance is balanced.
+So, I would request everyone,
+that if you are doing this,
+I mean,
+AI is coming to your help,
+like an assistant,
+and assistant is helping you,
+and you are getting lazy,
+don't do this.
+Again,
+I am very helpful in this long-term productivity.
+Okay.
+This loop engineering topic is clear to everyone.
+I was,
+I can see there were multiple doubts.
+Once you ask your doubts again,
+because we were interacting multiple times,
+so I missed many doubts.
+If anyone has doubts,
+then you can ask them.
+I can see that
+if you are doing this,
+then you are limited in time
+spending from engineering.
+Prem,
+Nidhi,
+I would say,
+if you want to go into basics,
+I mean,
+if you want to develop that kind of thing,
+that any application,
+any production,
+at any level,
+if you can fix it,
+then study first prompt engineering,
+then loop engineering.
+But if you go to production level,
+that I should leave it,
+study loop engineering.
+Parish,
+thank you so much.
+Today,
+Krishan is also watching,
+Himanshu's son.
+Krishan is also watching Apple Philop.
+Come on,
+don't give anyone any doubts.
+No.
+Krishan is also watching Apple Philop.
+Come on,
+don't give anyone any doubts.
+No.
+Krishan is also watching Apple Philop.
+Come on,
+don't give anyone any doubts.
+No.
+Come on,
+move ahead.
+Now the next topic we are going to discuss,
+is personally my favorite,
+and that is my favorite because,
+I don't even know the outcome of that topic.
+Literally,
+I am not able to analyze it,
+that this theme,
+this topic,
+in which direction it is going.
+Okay.
+Now,
+let's discuss that.
+A new thing is coming out in the market,
+and that thing is,
+will open source model be open source anymore?
+Will something like open source,
+exist or not?
+This thing is coming out a lot in the market.
+Why is it coming out?
+Let's discuss that first.
+Okay.
+So,
+let's formulate the whole story,
+why these things are made.
+First of all,
+I will show you the AI leaderboard of web development,
+which is coding problems.
+If I see here,
+in top 20,
+GLM 5.2 open source,
+GLM open source,
+open source,
+open source,
+your WinMax open source,
+Win open source.
+Means,
+see yourself,
+in top 20,
+5 or 6 models are your open source models.
+Means,
+open source model are performing very, very well.
+Okay.
+You all must have used it,
+and you all can relate to this,
+that open source models are performing very well.
+You are getting very good output,
+and you are achieving your task very well.
+GLM is a very great model.
+Right.
+So,
+what was the first point of our story?
+That point is,
+just a minute,
+that point is,
+that open source model is performing very well.
+Excellent.
+They are beating,
+they are at competition with closed or proprietary models.
+Okay.
+This is our first point.
+The second point is,
+about an recent cyber attack,
+which is called as JIT Puffer.
+Who all heard about this?
+Anyone heard about this?
+Okay.
+I forgive you.
+Look,
+actually,
+in the first week of July,
+in 2026,
+there was a cyber attack,
+whose name was JIT Puffer.
+Okay.
+It is a cyber security company,
+whose name is SysDick.
+This basically,
+the firms are provided with cyber security.
+Okay.
+What they did,
+they reported a cyber attack.
+This cyber attack was basically made on a medium sized company.
+Although,
+the company,
+the company where the cyber attack happened,
+they didn't disclose the name of that company.
+But they have mentioned the whole report,
+that it was a medium sized company.
+There, this cyber attack happened.
+Okay.
+What happened was,
+the name of the company,
+we took it as ABC.
+At night,
+around 3 o'clock,
+the ABC company's servers,
+they started behaving very strangely.
+The way the server behaves,
+they started behaving very strangely.
+And,
+what happened inside the BITS,
+their server got locked.
+The data from this server got deleted.
+And,
+in this server,
+the password of the server was changed,
+and a ransom note was added.
+They demanded a finality.
+This is the whole thing.
+Okay.
+The server of this company.
+Right.
+Now,
+what actually happened is,
+although,
+whatever attack happened,
+the password that was made to be attacked,
+that was basically,
+a low level security password was made.
+Okay.
+Because of which,
+SysTick was able to crack this cyber attack,
+and they recovered this password,
+and took back the access of their database.
+Right.
+So, what actually happened was,
+the cyber attack was successful.
+The database got locked,
+the data was deleted,
+the data was asked for ransom,
+everything was done.
+But,
+there was a slight mistake here,
+so,
+they recovered everything.
+Now,
+when SysTick started analyzing this cyber attack,
+they found a shocking thing.
+First of all,
+what was the cyber attack?
+This was a medium sized company,
+that was basically built over LangFuse.
+Right.
+It was built over LangFuse,
+it was made over LangFlo.
+LangFlo is again an open source.
+So,
+the cyber attacker,
+what that cyber attacker did was,
+LangFuse had a huge vulnerability,
+used it,
+and used it to enter their database.
+It is something like,
+there is a very big room,
+it is highly secure,
+but there is a small room in its size,
+and you entered through that room,
+and now you have the access to this whole secure room.
+So,
+this cyber attacker,
+he used LangFlo's huge vulnerability,
+and entered the database using that vulnerability.
+Right.
+Now,
+what happened in actual,
+when the logs of this cyber attack were analyzed,
+what was found in the logs,
+that,
+in between,
+it happened that,
+this attack,
+almost failed.
+Right.
+But,
+within 31 seconds,
+within 31 seconds,
+what happened?
+A new code was generated.
+Right.
+A new trajectory was generated,
+and this attack continued.
+Do you believe,
+in 31 seconds,
+you can write code?
+Not possible.
+So, the first suspect came from here,
+that this attack,
+was done by an AI agent.
+Then, further, when the logs were analyzed,
+so, if you all use AI,
+then AI thinks,
+it writes its steps in between,
+that, let's,
+first to do this,
+okay,
+I have done this,
+now let's do this.
+A writes such steps in between,
+yes or no?
+Yes or no?
+Quick.
+Right.
+It writes such steps in between,
+when the logs were analyzed,
+then it writes such steps in between.
+So, one thing was confirmed here,
+that,
+this attack,
+was done by an AI agent.
+Right.
+So, when further used in its coming,
+then basically,
+to plan this attack,
+light LLM was used.
+Light LLM is basically,
+an open source framework,
+through which you can run any LLM.
+Okay.
+Light LLM framework was used,
+and a little bit of Python programming was used.
+What happened is,
+the human hacker,
+he used only once,
+that light LLM,
+by using Python programming,
+he ran the LLM,
+he ran the agent.
+The agent executed all the attacks by itself.
+What vulnerability to find,
+how to hit that vulnerability,
+how to enter the database,
+how to change the password,
+how to give ransom,
+when to give ransom,
+AI agent,
+all these things,
+by itself,
+figured out.
+And this was,
+a very, very, very, very,
+security concern.
+Now, a question arises from this.
+My GLM, DeepSig,
+these models,
+are so powerful,
+they can clash with models like Opal.
+Do these models,
+should be open source in actual?
+Now, I will ask you the answer.
+Should these models be open source?
+What do you think about this case?
+Tell me.
+Yes or no?
+I guess, no will be said.
+These are the models of that level,
+which are your big AI labs,
+these are the models of those labs.
+So, these should not be open source.
+This has become a big concern.
+And this thing,
+since the Jade Puffer attack has come,
+this thing is troubling the world.
+Okay.
+Now, there is a big problem in open source.
+The closed models,
+the proprietary models,
+it is difficult to jailbreak them 20 to 30 times
+as compared to open source.
+Because open source are made,
+you can download them.
+So, they are not put much security around them.
+Closed models,
+the paid models,
+which are not open source,
+they have good security.
+Open source model has less security.
+This is the reason.
+They are easy to breach.
+And this point,
+Jade Puffer point and easy to breach point
+have led the world to open question.
+And that question is,
+should open source model actually be open source?
+Practically speaking,
+nobody has an answer.
+Right?
+So, what happened in the first news?
+The first news was that open source model is highly capable.
+The second news was that Jade Puffer is being attacked.
+What happened in the third news?
+The Ministry of Commerce of China,
+they actually held a meeting with their top AI forms
+like Alibaba,
+Biden,
+Xi.
+They held a meeting with these AI forms
+and in that meeting,
+they proposed the proposal
+that we will respect the access of open source models
+just like USA.
+USA is restricting access of its models.
+So, they are saying that we should also restrict access of our models.
+So, there are three news.
+One is saying that AI models are good.
+The other is saying that AI models are good,
+but should they be publicly available?
+No one knows.
+Countries are saying that what should we do?
+We should restrict our own models,
+our proprietary models,
+and the upcoming models.
+We should restrict them.
+Not only restrict them,
+but we should restrict them.
+We should not give them to anyone.
+And honestly, at this point,
+I am seriously unable to judge
+whether open source models should be open source.
+Because I have this question in my mind too.
+Because when these logs were read,
+I have read the entire blog,
+when these logs were read,
+there was no mention in it.
+There was no such thing as a proprietary model
+or an open source model.
+But there is a high chance,
+means 70% chance that this open source model was used.
+It is easy to reach.
+But
+should people of these countries
+use open source models to work in this way?
+Should it be mid-part?
+No one knows.
+So,
+at this point,
+I am leaving you with an open question.
+That is, should open source models be open source?
+Will open source models be open source?
+I am not
+with any of them.
+I really have no answer.
+Both the aspects are given.
+Everyone has their own problems,
+everyone has their own problems.
+Now,
+it is totally up to the world,
+how they think.
+Am I audible now?
+Is my voice audible now?
+Is it fine?
+Can someone confirm now?
+Is my voice fine?
+Perfect.
+I will turn off the camera now.
+Okay.
+So I hope you all understood this point.
+The point that I am trying to convey.
+Till here,
+if anyone has any doubt,
+any point or any discussion
+that you all want to carry,
+anyone.
+If no, you all can write no.
+And we can continue.
+Guys,
+quick yes or no or quick question or discussion.
+Today I feel everyone is getting bored.
+No one is interacting today.
+What happened to everyone today?
+Okay.
+Let's move ahead.
+Recently,
+some companies have launched new models.
+And honestly,
+at this point,
+if I tell you,
+then new model launches are
+not an impactful thing anymore.
+Every model is launching.
+The new models are not making as much difference
+as the existing ones.
+I mean,
+I don't find all of them normal.
+But still,
+let's discuss some of the few models
+that have recently launched.
+One was Nano Banana Pro.
+Gemini,
+Google launched Nano Banana Pro
+on June 30, 2026.
+Nano Banana 2 Lite,
+sorry,
+Nano Banana Pro,
+not Nano Banana 2 Lite,
+Gemini launched.
+The specialty of this model is
+blazing speed.
+You give it a prompt
+and within 10 seconds,
+it will generate an image for you
+and give it on the same.
+This model is highly affordable.
+This model is made for affordability.
+You can make this model
+10,000,
+sorry,
+10,000 images
+to generate images.
+This model will charge you only 0.034 dollars.
+Very cheap model.
+Okay,
+so if you have any app that generates multiple images,
+you can use this model.
+Okay,
+now it's not cheap,
+it's a bad model.
+You can use this model to do conversational editing.
+You can tell this model what to edit,
+what not to edit.
+This model will do it for you.
+This model maintains the character consistency.
+It's a very big problem.
+Generally,
+whatever you have,
+when you do multiple type editing,
+character consistency breaks,
+character changes.
+Here, his clothes will change,
+hair will change,
+face will change,
+many things will change.
+Okay,
+in this model,
+that thing is not there.
+Character consistency is maintained.
+Right.
+Okay,
+again,
+this model is trained on real world knowledge.
+It means that it understands the physics, chemistry, environmental issues of the real world.
+And it can generate images for you by using that understanding.
+In fact,
+I will show you a demo.
+I am in Google AI Studio.
+Here you can try any model.
+Gemini or Google.
+And let me show you some history.
+Let's see.
+See.
+I was trying this model.
+Okay.
+What you have to do is,
+as you go here,
+you just go to the side,
+from here,
+from the image,
+select this model,
+Nano Banana Toolkit.
+Right.
+When you open it,
+there will be a playground.
+Go here and select the model,
+Nano Banana Toolkit.
+In fact,
+I will show you.
+I have written the prompt here.
+So,
+this is my prompt.
+Cozy Wooden Camel Tucked Inside a Quiet Snow Pine Forest During a Bright Winter Afternoon Cinematic Lightning.
+And see the speed.
+I sent this prompt.
+And within 10 seconds,
+I will get the image generated.
+The image generation model doesn't generate images so fast.
+See.
+In 8 seconds,
+I will get the image generated.
+Right.
+Now, I have to edit this simply.
+Very simple.
+I am saying,
+change the time to night.
+And this,
+it is made on advanced technologies,
+advanced conserved.
+Okay.
+So,
+maintain all these things,
+generate output and give it to you.
+It is taking little bit time this time.
+And see,
+you got the edge.
+Same HUT.
+Same HUT.
+Same logs and everything.
+And you will get changes.
+Right.
+Along with that,
+if we show you the character consistency,
+then,
+I have written this prompt.
+See.
+It is a 3D animated illustration of a pixel line like a style showing a young splitter with district messy curly red hairs.
+The character is varying.
+I have given the description of the character.
+And I am saying that this image is generated.
+Basically, I want to generate a storybook.
+See.
+The image will be generated where a small boy will be there,
+whose hair is red,
+wearing a green hoodie,
+and I am holding it.
+Right.
+See.
+Now,
+change this image.
+Notice the consistency.
+It is free.
+It is free.
+Right.
+You can use Nano Banana 2 for free.
+See.
+Notice the consistency of the image.
+Notice the character consistency.
+Notice the character consistency.
+Making comics,
+generating the image of comics,
+is going to be very useful.
+Right.
+One more editing if I am here.
+It is taking time this time.
+I don't know why.
+I shouldn't have taken so much time for this model.
+See.
+Again, see the character consistency.
+Now, if I am writing a magazine,
+how much consistency does my character have?
+Just imagine.
+Right.
+I will show you one more demo.
+This is a very simple model.
+I am just writing a magazine.
+Now, if I am writing a magazine,
+how much consistency does my character have?
+Just imagine.
+Right.
+Right.
+I will show you one more demo.
+It is free.
+Any of you can use that.
+You can just go here and select the image model.
+Light one is,
+it is free for here.
+How much time is it free?
+I don't know.
+Maybe Gemini will tell you about its pencil.
+You have to get that.
+It is free for now.
+Okay.
+It is generating.
+Let's just wait.
+I don't know.
+Means, in multiple iterations,
+see, in the first image,
+it was generated in 6 seconds.
+In the second, 11 seconds.
+In the third, 21 seconds.
+As soon as I am doing multi-turn conversation,
+it takes a little time.
+But it can generate images in less than 10 seconds.
+Okay.
+I hope you got an idea of the model.
+Once I was in the side,
+I will show you one more prompt through which I will basically tell you
+that it has real-world understanding.
+Okay.
+So my model is already selected here.
+I basically want to generate an image of the drainage system,
+modern system of the modern European time.
+And here I go.
+Till then, see, this image is being generated here.
+I guess I have, oh sorry,
+I have copied and pasted the same prompt here and see.
+How much correct text has come.
+The full knowledge you have,
+you can go and see it in Google.
+Yellow, Arlous, Arcus,
+these words are actually existing.
+I have tested.
+Castellum Diversium,
+ViaStreet,
+Aquaroman Funds,
+Distribution System,
+here it is,
+Distribution System,
+Qualcast Sever,
+these words exist.
+Don't you think how great this model is?
+It has real-world understanding.
+It has real-world understanding.
+You will get the image in 5 seconds.
+Hope you all are finding this model very interesting.
+Yes or no?
+Okay.
+Just like that, Google has launched another model along with Nano Banana 2 Lite,
+that is Google Omni Flash Preview.
+This is a video generation model,
+which has been launched with the purpose that you can generate videos at a very low price.
+The above qualities I told you about for image generation,
+all those qualities are for video generation.
+Now the problem here is that if you select this model,
+you have to pay.
+This is not free.
+If I show you here,
+Omni Flash Preview,
+Omni Flash Preview.
+This model is paid.
+You have to connect your API.
+I am already here on Germany's subscription.
+So I have an API.
+So if I give any prompt here,
+then I will get the output here.
+See.
+But again, for this,
+you have to make your own API,
+you have to enable billing on it,
+and then only you can use it.
+First, this is the cost.
+N-Pod $1.5, output $9.
+Text audio video and full video gains output $17.5.
+Okay.
+Now I will tell you one more alternate for this.
+That is,
+if you have a Jio SIM,
+go to Jio SIM and take Google Pro subscription.
+And when you take Google Pro subscription,
+after that you have to go to
+Google Flow.
+This is free with Jio SIM,
+Google Germany subscription.
+Okay.
+Now see.
+I will show the video first.
+See the video.
+How many cinematic views are coming,
+how much of a cinematic environment is being made.
+How wonderful.
+Okay.
+So you can use it here by paying.
+If you are not paying,
+then go to Google Flow.
+Click on the link that comes first on Google Flow.
+And then go here and create a new project.
+Chicken.
+I copy some prompts that I have already written.
+So that I can test it and show you.
+This is an prompt.
+Okay.
+I copy it from here.
+I can copy it.
+Okay.
+So don't do anything.
+Go here,
+make your project.
+And after making the project,
+you have such an interface.
+Go to the video here and select Omni Flash model.
+Okay.
+When you take Pro,
+then after taking Pro,
+you will get daily credits.
+Okay.
+Now these are daily, monthly.
+I don't know what Google policies have changed.
+But as far as I remember,
+these are daily credits.
+Okay.
+Now you will get credits here.
+Right.
+Now you can use these credits here to generate videos.
+For one video, 20 credits are required.
+And if you are subscribed to Google,
+then you can easily take Google MyGio app.
+You get 1000 credits a day for free.
+Okay.
+Just go here and paste your prompt.
+And you will get the video.
+It is generating.
+It's taking time.
+Till then, no doubt about anyone.
+They can ask.
+Yes,
+Pramini, creation will be very, very fast.
+And these two models,
+I personally like a lot,
+I mean,
+I didn't like the video model that much.
+But I personally like the image model.
+Here,
+your videos are being generated.
+Let's just wait.
+Till then,
+no doubt about anyone.
+Question.
+But please ask.
+If no,
+then you can write no.
+Okay.
+We did generate.
+I basically asked for a futuristic video
+where it is written in Omnix.
+And this is my video.
+Which is being processed.
+This is the video.
+Okay.
+So,
+I have created a video.
+I have created a video.
+And this is my video.
+And this is my video.
+And this is my video.
+And this is the video.
+Great work.
+This is the second video.
+Second video.
+Right.
+So, Google flow use.
+I have used it for multiple purposes.
+I have done multiple things with it.
+It's a good platform.
+Where you get a lot of things for free.
+If you want to pay,
+you can pay.
+But if you want to generate for free,
+I can generate for free.
+Right.
+If I show you more videos generated from this model,
+this is the video
+that is generated from Omniflash.
+This is not generated from Omniflash.
+I am sorry guys.
+Okay.
+Let's move ahead.
+Our GROK
+has a new model.
+Right.
+And SpaceX,
+which is a company
+along with Musk,
+they have released their new model.
+That is GROK 5.5.
+Again, it's a new model.
+GROK's XAI is the best model so far.
+And this model,
+the thing to keep in mind is
+that it is a worker model.
+It is not a model
+that only gives you the output of the input.
+It is a model that can work for you.
+Okay.
+Right.
+It is that kind of model.
+Again,
+like Opus, Fable,
+it is the same.
+They all work in the same category.
+It is a model of that category.
+It is very fast.
+It can work beyond coding.
+The main thing is its pricing.
+So,
+the pricing of this model is comparatively very low
+as compared to its competitors.
+Like Opus, GPT, their pricing.
+Okay.
+Now, it is simple to use.
+Again, this is paid.
+You have to pay for it.
+This is the most premium model of XAI so far.
+What you have to do for this is simply
+search GROK 4.5.
+Enter using GROK 4.5.
+Try for all free.
+You will get in the top right,
+try for all free.
+After that,
+you will get the interface.
+Just type your prompt out.
+You have to run it in command line,
+copy it and put it in command line.
+Right.
+This is the model.
+Again,
+GPT has also launched its 5.6 series.
+That was publicly launched on 9th June.
+It was stuck with the American government.
+After that, it was launched.
+So, in this series,
+again,
+they have launched three types of models in this model series.
+One is 5.6 sole,
+which is the sole category model.
+That is their flagship heavyweight model.
+This is their smartest model.
+They have made it to solve complex tasks,
+complex problems.
+Then they have 5.6 lunar.
+The lunar is their simplest lightweight model.
+It does any task very quickly.
+It is made to do quickly day to day tasks.
+And to get the best of both the worlds,
+they have 5.6 step.
+It will give you advanced tasks
+and it will give you lunar as well as speed.
+So these are their models.
+Again,
+models will keep coming and going.
+I am personally feeling models are now no more a commodity
+for any air.
+Okay.
+So this was all for this session.
+I am open to any of the questions or any of the.
+Anyone any questions?
+I hope you all enjoyed the session.
+If you have any complaints,
+you can please ask.
+Sir,
+I am getting a $100 cloud subscription.
+I don't understand how much will it be?
+Depends on how much work you do.
+Let's say I have a monthly $20 subscription.
+That is also saved because my work is generally not done by the cloud.
+I have a monthly subscription of $20.
+I don't get the coding done by the cloud.
+I personally find the coding of the cloud very complex.
+I use open code.
+I find its coding simple.
+In reading and understanding.
+So I don't use the cloud for coding.
+This is my personal preference.
+I basically use the cloud for my PhD work.
+And I save my money in it.
+Thank you, Alisha.
+Sir, for many task or company prefer to use 4 series
+wherever we can.
+Cloud 5 series performance is not waiting for us.
+Yes, that is the reason Tanya I am saying that model is no more fascinating anymore.
+Model is not fascinating anymore.
+It is not really.
+New series is coming.
+2-3% better performance than the old series.
+Cost is 4 times more.
+So I don't think that new series.
+I mean, I don't know why this is my personal preference.
+Model launches are no more fascinating.
+I don't think there is a great model today.
+Whose architecture is different.
+Like the architecture of GLM is different.
+Because of which it uses the context very well.
+If something like this comes, then it is revolutionary.
+But the coming of the model will keep coming.
+I mean, we are into this era.
+Like every month, Hindustan Unilever releases another perfume of Lux.
+Liveboy releases another perfume.
+So as the perfume is coming, I think the models keep coming.
+We are into that era.
+Yes, I mean, the models will come.
+Companies have to stay relevant, they will release the models.
+But the thing is that the main point is that
+whether that new model is actually bringing a revolution or not.
+That is the main thing.
+Now I thought that this model of Gemini is better.
+Because it is solving a very big bottleneck.
+Even after giving less than one dollar, it generates 6,000 images.
+Very big really.
+So this is the model that we should talk of.
+Work is done by the people.
+But it is cheaper.
+This is the model.
+Now the cost of the 5.6N is so high.
+Output of 30 dollars.
+It is very costly.
+So I don't think that models should be any craving anymore.
+Arshid, I am doing my PhD.
+Basically, I was planning to do in frugal AI.
+But again, after having a discussion with the guide and co-guide,
+I have moved into doing PhD in the theme AI in market place.
+Where buyer and seller both are AI.
+Means you must have seen that you open any Zomato.
+Nowadays, you have a chatbot in Zomato.
+So actually you are not purchasing there.
+I am suggesting a chatbot for you.
+You can purchase on the chatbot's suggestions.
+This is what happens at the seller end.
+Sellers have also set up agents with them.
+There is a company called Nacom.
+Narsam, I am not getting the name.
+Their entire sales team is AI.
+So how is this new world behaving?
+Where both seller and buyer are AI.
+As a human, I used to get affected by posters,
+by the court, by marketing.
+How is this agent getting affected?
+So that is my core theme.
+And how to do PhD along with working?
+Don't ask me, dark circles are there.
+It is true.
+Next generation AI strategy centered on achieving strong model performance
+while keeping operational cost low.
+Kapinda, I believe in next generation AI strategy should be concerned
+about AI governance.
+I am more worried about AI governance.
+If someone is known about dark web, dark web,
+I mean, they are sitting so far inside that I don't know what they are breaking in mint.
+So I am more about AI governance.
+I mean, this is my personal preference.
+Otherwise, thousands times, lakhs and crores of intelligent people are sitting into the top directors,
+into the top management of these AI labs.
+They can take the decisions wisely.
+But my personal preference would be AI governance.
+I am second in cost.
+No idea.
+Okay, is there any other doubt?
+Thank you, Tanya.
+Thank you, Shivani.
+Gautam, let's try.
+The schedule is packed now.
+You must have seen your monthly schedule.
+There is no hurry to do the new session.
+You are already having 5-6 sessions a week.
+So if we add one more, then it becomes a burden.
+I mean, everyone gets PR.
+So let's see next month.
+Thank you, Kapil.
+Okay, so I guess there is no more question left.
+So let's meet again on when.
+When do I have next session with you all?
+I guess I have next session with you all on month end.
+So let's meet you again on month end.
+Thank you, everyone.
+Thank you for your time.
+Good night.

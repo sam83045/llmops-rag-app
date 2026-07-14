@@ -1,5 +1,4 @@
-WEBVTT
-Hi guys, good evening.
+﻿Hi guys, good evening.
 Am I audible?
 Okay.
 Am I also visible?

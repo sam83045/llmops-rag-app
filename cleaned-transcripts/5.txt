@@ -1,0 +1,4092 @@
+﻿Hi everyone. Am I audible? Someone please confirm.
+Perfect.
+That's great.
+Very good.
+I guess you all know our agenda for today.
+So there was a very in demand topic that you all were saying that we need a lecture on loop engineering.
+And loop engineering is currently running on high.
+The founder of Claude Porte is saying that I am not prompting LLM anymore. I am building loops.
+Andrew Ng, one of the top pioneers in the AI industry, he has written an article on loop engineering.
+Lang chain, Lang graph, Lang fuse, these big frameworks are releasing articles on loop engineering.
+So loop engineering is gaining hype.
+So in today's lecture, we will discuss what loop engineering is, how it can be implemented, how it can be implemented, what use cases are going to happen.
+Through all this, I will explain to you about loop engineering.
+Everyone clear with today's agenda?
+Perfect.
+So I have one more thing to discuss.
+Today's lecture will be taken by Rupinder.
+Rupinder is the team member who recently joined the campus.
+He has been working on loop engineering for the past two weeks.
+In his previous experience, he has worked on agent harness, agent engineering, he has worked on loop engineering, he has worked on you can say fine tuning.
+He has worked on all these topics in his past experience.
+And he recently joined campus.
+So today's lecture will be taken by Rupinder.
+He has a very great knowledge.
+His teaching style is very perfect.
+And you will surely enjoy the session.
+So what you all need to do is you all need to just welcome and be warm with Rupinder.
+It is his first lecture as a tutor on campusX.
+Although he has taught students, he maintains an Instagram channel where he already teaches.
+So all I need is to be patient today.
+Be a little bit warm with Rupinder.
+Am I clear?
+Who is going to take the lecture today?
+And am I clear with the profile of the person?
+Perfect.
+So I am handing over the mic and camera to Rupinder.
+And Rupinder will take on from now.
+Good evening friends. How are you?
+Is everyone hearing me?
+Hello. Is everyone hearing me?
+Okay.
+So as Ajay sir has given my introduction, let's start the session.
+So today's session is going to be on loop engineering.
+First we will discuss what is loop engineering.
+So we will see how to implement a loop in an AI domain.
+We will read the building blocks of the loop.
+Then we will see the live demo of loop engineering.
+And we will see all the use cases of it.
+So let's start the session.
+Is everyone able to see my screen?
+Is everyone able to see the presentation?
+Okay.
+So let's start the session then.
+So today's topic is loop engineering.
+So if I tell you a little bit about this topic,
+you must have heard about prompt engineering.
+So how did this happen?
+When chat GPT was launched, we started talking to chat GPT.
+Basically you would give it a prompt and it would give you an answer.
+So what happened first is when people started chatting to it,
+they would write a lot of chat.
+Basically they wrote anything in the chat and then chat GPT was expected to give an answer.
+This went on for some time.
+And then a term was born from here, which we called prompt engineering.
+Which means the way you talk to an LLM,
+the way it should be done, what should be done,
+all that came under prompt engineering.
+After that, prompt engineering developed.
+Then what happened?
+Then a new term came in the market,
+which was called context engineering.
+You are giving a good prompt,
+but you will have to tell the LLM which part of the chat you have chatted with.
+Which part of it you should remember.
+Which part you should ignore.
+You will have to tell this too.
+If you have given it to a file,
+then you will have to remember how much to read that file.
+Then context engineering was born.
+After that, another new term was born,
+which was called harness engineering.
+In which we had an agent, we had a model,
+whatever we have to build around it,
+to get it to work, to execute our tasks,
+we named it harness engineering.
+Then harness engineering also evolved.
+Then a new term came in the market,
+which is called loop engineering.
+So this was your whole context,
+through which you got to know that
+in this generative AI field,
+where this loop engineering is placed.
+Because if you want to read a topic,
+then you should know first,
+where that topic came from.
+It's not like yesterday it was not a topic,
+and today it has come.
+We have seen the whole flow so far.
+First prompt engineering, then context engineering,
+then harness engineering,
+and then loop engineering,
+which is the topic of our session today.
+So we will do this session in depth.
+We will see the demo,
+we will see everything running.
+So let's move ahead.
+So today's session,
+starting from this session,
+first let's see a demo of our loops.
+So here is my VSCode screen.
+Chat, can you see my VSCode screen?
+Okay, so here you are seeing a file
+which is called main.pile.
+And it's a simple file,
+in which we have designed an example
+for this session,
+which is very basic.
+We have designed it because
+if I had designed an advanced example,
+then the advanced person would have understood,
+but the basic person wouldn't have understood.
+But if I start with a basic example,
+then the basic person will understand,
+and the advanced person will also understand.
+So we have kept a very simple topic,
+we have taken simple examples,
+because our focus is loop engineering,
+not looking at examples and code.
+So you must be seeing a very simple code
+on your screen,
+which has a simple print statement,
+which is written in Python.
+And if we run this,
+then we all know that in our terminal,
+this will be printed as Good morning to the class.
+Okay?
+After that, you will see here on the side,
+another folder has been made,
+which is called docs.
+And this file's documentation is written here.
+And what we have written in it,
+is the print statement Good morning to the class.
+Okay?
+Now this is done.
+Now you see, I open it side by side.
+Okay?
+Now you see,
+if I change something here,
+like I change Good afternoon instead of Good morning,
+okay?
+So is this documentation correct?
+No.
+What is my code saying?
+My code is saying that when this code will work,
+then it will print Good afternoon to the class.
+But my documentation is saying that
+this code will print Good morning.
+Then what should I do?
+Because I have manually edited the code,
+then I will go here and manually do it.
+Okay?
+This seems very easy.
+Now another engineer came instead of me.
+Okay?
+He saw that it is not Good afternoon,
+now it is Good evening time.
+So I do one thing,
+I write Good evening here.
+He wrote Good evening.
+Then the documentation was wrong.
+So he saw that the documentation is saying Good afternoon again
+and my code is saying Good evening.
+So he wrote Good evening here again.
+Okay?
+Now think about it,
+here we have maintained only one file.
+One is a Python file
+and one is its documentation.
+But when you go to the real world,
+you will be working on your company's code base
+as an AI engineer.
+Do you have one file?
+No.
+Then you will have many files.
+You will have front-end files,
+backend files, cloud files,
+database files,
+LLMs files, cloud files,
+chat GPT files.
+Then after that,
+these files will have different documentation.
+Okay?
+So think about it,
+if I change from 100 files
+to 2 files,
+is it humanly
+possible that
+I have to update the documentation
+of the code base?
+If 100 engineers
+are working on this code base
+which has many files,
+will I go there alone and edit?
+Think about it.
+Absolutely not.
+So what if there is one thing
+which does my work on its own?
+What?
+It updates the documentation
+on its own.
+My only job is to update the code
+of the code base.
+I only focus on my code.
+And as the code changes,
+it automatically
+updates my documentation.
+If this happens,
+how much fun will it be?
+So let's see a live demo of this.
+Okay?
+Now here,
+we will build a very small automation
+live,
+so that we can feel
+the power of the topic
+and we can understand it.
+After that, we have
+written a simple prompt here.
+Okay?
+We have written a simple prompt
+and we have entered it.
+And we have entered
+this prompt.
+Now you can see
+what is the codex,
+what is coming on the screen,
+what is going on here.
+So you don't have to worry.
+The topic we are going to read,
+we are just seeing its demo
+so that we can understand it
+in a good way.
+Because if you want to read about a topic,
+then you should know what that topic does.
+Okay?
+Now just wait a little
+and this demo will automatically be created in front of you.
+Okay?
+Let's wait and watch.
+Now this
+automation automatically
+is being created.
+Everything will happen automatically.
+And we will discuss about it
+later.
+What happened,
+what are we doing,
+and what will be the benefit of doing it.
+We will just see
+an example of this.
+Okay?
+Now our prompt
+has been run.
+And
+Okay?
+Now you will see here
+that right now in our same file,
+if I write this here,
+I will change it completely.
+Okay?
+I have changed it completely.
+Like I wrote,
+this is our
+loop engineering class.
+Okay?
+Now you think that I have changed it,
+but no.
+Now I will
+turn on the loop
+that we have created from the backend.
+Okay?
+Now the automation is on.
+Now we just wait here
+on our code screen
+that this automation will automatically run
+and in the backend,
+all our loops will automatically run
+and our documentation will automatically
+be updated.
+Okay?
+Now you see,
+you can see my hands,
+I am not doing anything.
+And this is our
+code that we have updated.
+This is our loop engineering class.
+But our documentation is not updated yet.
+Now the automation that we have
+prepared in live,
+this automation will read this code
+and after reading the code,
+our documentation will update it automatically.
+So let's wait for it.
+Okay?
+And here we can go and see
+what our automation is doing right now.
+We will also see
+what our automation is doing right now.
+Okay?
+And our automation is running right now.
+Let's wait and watch
+and see what results it gets in live.
+Okay?
+It is taking some time
+because
+the loop is automatically
+running behind it.
+And whatever context we have given it,
+it is reading it and updating it.
+Then it is sending it to chatgpt models
+and then our loop
+will run in the end.
+So let's wait for it.
+And then we will see its practical too.
+We will see its explanation too.
+What happened and then
+all the loop engineering details too.
+So while talking,
+it updated our documentation book automatically.
+Earlier,
+it was in this documentation
+Good evening to the class
+or good afternoon to the class.
+And it wrote this code prints
+this is our loop engineering class.
+And I haven't edited anything here.
+This loop
+automatically went to the backend
+and it updated everything automatically.
+Okay?
+So this was a live demo of loop engineering
+in which we quickly
+built a loop
+on the basis of documentation
+or to update our code.
+And in live we also saw
+how we can use it
+in our real world task.
+Okay?
+So now let's go after this
+and we will turn off our automation.
+And after this let's go
+to our
+presentation.
+Okay?
+So, is everyone clear up to here?
+Is everyone clear up to here?
+Okay, fine.
+Yes, yes, yes, clear, clear, clear.
+Okay, okay, okay.
+Okay.
+Here a question has come that
+why does it take so much time to do a simple task?
+That is because
+our loops
+are running on backend
+but they also take some time
+to run.
+When you build a loop for the first time
+it creates a new memory file
+on that time
+and it reads everything for the first time.
+Now when you run this loop for the next time
+then it doesn't need to start from the beginning.
+It will run from
+where it left last time
+and it will answer you
+very soon.
+That's the reason for it.
+So, let's go further.
+Now let's discuss our presentation
+which we have made for this topic.
+Okay?
+So,
+here is my presentation
+so let's start.
+Now what will be going on?
+Everyone knows that you are talking
+to chat gpd or any agent at this time.
+Okay? Now we understand
+that we will start from scratch.
+How do you talk to chat gpd?
+You give chat gpd
+some...
+How do you talk to chat gpd?
+You give it some prompt
+like
+search for
+what is ml?
+You gave this prompt.
+Then chat gpd or
+agent did something
+and gave you the result.
+Then you give the result.
+Then you check the result.
+Okay?
+The definition is okay.
+Then what do you do after that?
+You write a new prompt.
+For example, you understood ml.
+Then you asked in the next prompt
+what types of ml is it?
+Okay?
+Then
+it must have given you some answer.
+Then you checked the result.
+And this is how it goes.
+Okay? Now think about it.
+In all this flow
+if I
+sent a message to chat gpd
+this was my message 1.
+Then it replied something.
+Okay? Then I sent some message
+message 2.
+Then it replied something.
+If I don't send
+message 3.
+After this I don't send any message to it.
+Will chat gpd give me some answer?
+Think about it.
+No, right?
+This means
+all the chat bots
+or all the agents
+will work till
+you explicitly
+write them and give instructions.
+Okay? So think about it.
+Your time is
+the same. You have to write
+and after that
+whatever he did, whatever he gave
+he has to read. And after that
+you have to tell that
+you have done it. Now do this.
+Okay? So think about it.
+Models have become so intelligent.
+Claude Faber has come.
+Claude Opus has come. Chat gpd's
+new model has come. Yesterday GROK
+has brought a new model.
+So many intelligent models.
+Still I have to
+give my time. I have to tell
+them to do this.
+Then I have to check their result.
+Then I have to tell
+them to do this. Okay?
+So even though the models have become so intelligent
+but you are still
+doing the same amount of work.
+Okay? You are doing
+the same work. Even though
+the models were weak before, still you
+were doing the same work. You were sitting
+giving prompts and then checking the answer.
+Now the models have become so intelligent, still you are
+doing the same work. Okay? So you are
+understanding the problem. That even though
+the models are intelligent, still I
+have to get them to work.
+I have to tell them
+to do this task.
+Okay? Now what is the problem
+in this? Now it is possible that
+you might say that the models have become intelligent.
+Sir, we will give the work to the
+model. I will write a good prompt.
+I have learned prompt engineering.
+I will write a good prompt. I will give
+a good context. And then
+I will tell them to do all the work in one go.
+Okay? This can also happen.
+Why should I do this? I am telling the first task
+and then he is doing task 1.
+Then he is asking for the 2k instruction.
+What should I do? I will do this.
+I have to do 5 tasks and in the first prompt
+I will give all the tasks.
+This can happen.
+You might be thinking that why can't I give in the first prompt?
+So when we
+tried this thing, we
+give all the tasks in the first prompt.
+Okay? So we had to face some problems.
+What were those problems?
+The first problem
+that came to us was context overflow.
+Okay? Context overflow
+means that suppose
+your model can read only 10
+words at a time.
+Okay? Now what happened?
+That he started working
+in the beginning. Okay?
+So his chat
+context window, which means
+the simple meaning of context window
+is that your model is working
+and he has
+how much data is read previously.
+Okay? What he has to read
+before you start working. Okay?
+Understood? So in the beginning
+when you first chat with him
+the context was very less in the first chat.
+Okay? So he did a very good job.
+Okay? The first task
+he did it right. Okay?
+Then you gave the second task
+he did it right too.
+Then you gave the third task, he did it right too.
+But in these three tasks
+what happened? His context window
+filled up this much. Okay?
+Then you gave task 4.
+Then all
+the context window filled up.
+Okay? Then he did it right
+and he did the movie work.
+When you gave task 5
+then that poor guy
+because his capacity is so much
+how many characters can he read at a time?
+Suppose 10. And he has read
+10 characters. But you are
+telling him to read 20 characters
+at a time so that you can do my task
+5. And that poor guy
+didn't say that my context
+has overflowed. I can read
+10 characters at a time and you are telling
+him to read 15-20 characters. I can't do it.
+So my context overflowed
+and he stopped there.
+Okay? So this problem was coming
+when we wrote good prompts
+long prompts
+and wanted to work with our model, with our agent.
+Second, the second
+problem that came was of infinite loop.
+What does infinite loop mean?
+That your model
+okay? You gave him a task
+to your model.
+Like he gave this task T1.
+He said that this is app.py
+its code doesn't work.
+Run this. Like run Merthi's.
+So he said that
+I will do this
+one correction
+and this one correction. This code was wrong
+so he did correction first.
+Then it worked. Then he did second correction
+and then it worked.
+Then what happened? When he did third
+correction, then the code didn't work.
+There was still error in the code.
+But now what should he do?
+He should do correction fourth
+and try something else.
+But what happened?
+Because of some reason
+maybe there was some problem in the model
+that he got stuck in this loop
+that he tried third
+but third one didn't work.
+But instead of going to the next one
+he tried third again.
+Again.
+Then he didn't do third again.
+As he didn't do third again
+he didn't go to fourth
+and tried third again.
+Then he got stuck there.
+So in this infinite loop
+he is repeating
+the same thing
+but he knows that
+it doesn't work.
+So this thing is said that our model
+our agent is stuck in infinite loop.
+So this is also a big problem
+because you don't know that
+you told him 5 things.
+Maybe he got stuck in the first task
+maybe in the fifth task
+but he didn't get stuck in the fifth task.
+So this is not in your hands.
+So this problem was coming when
+we wanted to make the agent work longer.
+After that needs super
+constant supervision.
+This means that
+you told him to make
+an app.py file
+and link it to all my front end
+and back end.
+Now what happened?
+He took the first step
+which was correct.
+Then he took the second step
+which was correct.
+Then he took the third step
+which was correct.
+Now what happened?
+He should have taken the fourth step
+but by mistake
+he thought that
+his flow went here.
+Fourth.
+Now he should have
+taken this step
+but what did he take?
+He took the fourth dash step.
+What else happened?
+Because nobody was going to tell him
+that he should have taken the fourth step
+but he took the fourth dash step by mistake.
+Now he implemented the fourth step
+and then
+he took the fifth step
+and then the sixth step
+went here.
+It was going like this
+but if he wanted to achieve his goal
+he should have taken the fourth step.
+But nobody was going to tell him
+that he was going in the wrong direction
+that he should have taken the third step.
+So he should have taken the fourth step.
+Then he continued to work
+and then
+he failed to achieve his goal.
+So this problem comes in third.
+Then the problem
+was the way completion.
+The way completion
+means
+that you give the model
+a task
+and then give it to them.
+Then the model
+he did a lot of deep research and did all the work
+and then he told you that the work is done
+the work is done
+but when you checked
+you found that the work is done only 90%
+90% done
+10% not done
+but my model is telling me that
+sir all the work is done
+100% done
+so this problem is called hallucination
+basically
+the model did not do the work
+the model has some weights activated in the inference
+that the model told you that the work is done
+and when you checked
+the work was not done
+so these were the 4 problems
+which were coming on the agents
+that if we want to make him work for a long task
+then we were facing this problem
+so as we were facing this problem
+similarly, the AI researchers also found that
+agents are not able to do long tasks
+so what happened
+so from here
+a term was born
+which was called loop engineering
+from here, to bring the solution of these 4 problems
+this concept was devised
+that what if there is a system
+in which we can solve the context problem
+and also save ourselves from infinite loop
+and also do the constant supervision
+and also check the weight completion
+and verify whether the model is telling the truth
+so the concept was called loop engineering
+and you must have seen that
+this loop engineering term is very famous now
+and the reason behind this is
+that the Peter Steenberg
+you must have heard the name Openclaw
+so basically, this is an agent
+24x7 which runs for you in the cloud
+and you can control it with your telegram
+and all the work that you can do on your PC
+you can do it with your telegram
+only by giving a prompt
+so the openclaw creator
+Peter Steenberg
+he wrote a tweet on twitter
+that you should not be prompting coding agents anymore
+that you should not be prompting coding agents
+so what should you do?
+you should be designing loops
+that prompt your agent
+you should not be prompting coding agents
+you should be designing loops
+which on your behalf
+on your place
+go and prompt your coding agents
+so you must have seen this word
+it is written loops
+we will discuss it in the next slide
+what loops mean
+as soon as this tweet came
+in one day, 6.5 million people saw it
+it went viral
+that the work of open AI
+the big creator of openclaw
+he is saying that coding agents should not be prompting
+and what is loop?
+so everyone was very curious
+everyone was wondering what loops mean
+after that
+you must have heard of Claude code
+everyone must have heard of it
+he is a coding agent
+he is going to make Claude code
+Boris Cherny
+he is an anthropic engineer
+he also said in a video interview
+I don't prompt Claude anymore
+I don't prompt Claude anymore
+so what do you do?
+I have loops running
+which prompt Claude
+and figuring out what to do
+loops are running
+and loops find by themselves
+what work to do
+and whatever work to do
+loops tell agents themselves
+so everyone thought
+this work is very good
+what is the concept of loops?
+that Peter Steinerer is also saying loops
+and he is also saying loops
+and then he said my job is to write loops
+that I am an engineer
+but now my job is not to write code
+my job is to design these loops
+then this happened
+then what happened?
+one engineer from Google
+Adi Osmani
+he wrote a long blog
+and what was the topic of that blog?
+the topic of that blog was
+loop engineering
+when these three things happened in one month
+very close
+then it spread on the internet
+what are these loops?
+that open AI people are also mentioning loops
+that anthropic people are also saying loops
+Google people have written a whole blog
+so this topic spread in everyone
+this is a new term
+this is a concept
+that we should also learn
+so this topic spread
+in the market
+so because of this
+in the last one to two months
+this term of loop engineering became so famous
+and everyone was so curious
+and curious
+that teach us also
+so in this session
+we will learn
+what is loop engineering
+now we have seen only the context of loop engineering
+so let's go to next slide
+till now what we have read
+are you clear?
+basically we have seen
+from where we started from prompt engineering
+then came to context
+then we came to hardness
+then to new term
+loop engineering
+then we saw that our models are so intelligent
+still we are not able to work
+I am sitting here
+and giving prompt again and again
+and then I am able to work
+if I don't give prompt then my agent is not working
+then we saw four problems
+that context is overflowing
+is getting stuck in a different loop
+is hallucinating me, is lying
+and then we saw
+four problems like this
+then we saw that
+why this term is so famous
+then we also saw that
+so you must be understanding
+that this term is so new
+concept is also new
+so let's go to next slide
+and in next slide
+we will see
+what is this loop
+so now we will see
+what is this loop
+concept of this loop
+so what we have seen before
+the first slide
+where we talk to agent
+how we talk
+we gave him some prompt
+then model takes an action
+means model must have taken some action
+maybe he gave you answer
+then you read the answer
+then next step is
+gets feedback from the environment
+you said
+what is ML
+he must have given some answer
+you read the answer
+and he said that this is very technical
+so you gave him prompt
+what prompt
+that teach me in easy language
+explain me ML
+in easy language
+then model
+took feedback from you
+explain in easy language
+then model decided
+next move
+he saw
+user asked me
+what is ML
+I gave him answer
+explain me in easy language
+then model
+explained you in easy language
+then
+you saw
+I understood this is very easy
+then you said
+now tell me
+what are the types of ML
+what is the feedback
+next prompt
+now user asking
+what are the types of ML
+so model must have decided
+what I explain to the user
+types of ML model
+then he explained
+types of ML model
+he explained ML model
+and this loop
+you see a loop is formed
+first this step is happening
+let's clear
+first this step is happening
+then this step is happening
+then we go back here
+then
+then this step is happening
+then this step is happening
+then this step is happening
+then we go back here
+you see a loop is formed
+you say something then he says something
+you say something then he says something
+you say something then he does something
+this is not taking the shape of a loop
+so we call this
+a loop
+so basically you are understanding a loop
+that even now
+when you are talking to chatgp
+you are doing in a loop
+you give some prompt then you get some answer
+you give some prompt then you get some answer
+and how long it takes
+until your goal
+is met
+for example your goal was
+to prepare ML
+as soon as you thought that I have to prepare
+machine learning as much as I needed
+now I am ready
+so you stop giving prompt
+as soon as you stop giving prompt
+your goal is met
+and this loop is closed by itself
+so we are understanding
+that even though this loop engineering
+term has just come
+but since I have come to chatgp
+whatever I am talking to chatgp
+whatever I am talking to chatgp
+that was also a loop
+then if I was running loop from before
+then why this loop engineering
+term became famous now
+now we see the answer
+that if I was working in loop from before
+then why didn't you tell me before
+so
+so the answer is
+that what was happening before
+that was the first loop
+in which you were still working
+you were a part of loop
+think about it
+you give some instructions
+human gives instructions or you gave some instructions
+agent did some work
+chatgp did some work
+codex did some work, cloud code did some work
+then you gave next instruction
+then what will happen after this
+agent did some work
+then you gave some instruction
+and then agent did some work
+you understand
+first you were a part of loop
+you understand
+now come here
+come here
+this loop engineering concept
+what we did in this
+in this we
+freed ourselves from this loop
+oh
+if I don't give
+instructions
+we discussed earlier
+if I
+stop the instruction
+where I stop prompting chatgp
+there it will stop giving me answers
+we understood this
+but if I
+am not prompting chatgp
+and still working
+then who is this
+who is making me work
+that is called loop engineering
+first you were a part of loop
+using loop engineering
+using loop engineering concept
+you designed a system
+what does that system do
+that system finds work
+system find works
+then what does that system do
+system assigns work
+that system
+goes to your place and
+makes you work
+then agent works
+and as before agent
+agent was coming and telling you
+that sir I have done my work
+now he is not telling you
+now he is coming and saying
+system system I have done my work
+the work you gave me you said write code
+I wrote it, my work is done
+then system checks result
+next step is
+system checks the result
+agent is saying that I have written the code
+now I will go and check once
+so he checked
+he said that this is correct agent has written the code
+then that system
+recorded the progress
+that means that system wrote
+that I have written the code
+now what happened
+system decides next step
+now that system
+decided by itself
+that we have written the code
+now we have to
+update the documentation of this code
+you understand the power of loop engineering
+what else would have happened
+if we take an example here
+that you
+you told chat GPT to write code for me
+so chat GPT must have written the code
+now if I don't tell him
+that
+update the documentation
+then will the documentation be updated
+but what is happening here
+here I am not in the loop
+who is in the loop, my system is in the loop
+and agent is coming and telling
+agent is telling my system
+then system is checking the result
+recording the progress
+then system decides
+now what is the next step
+I have to do
+as soon as he knows
+what is the next step
+then my system finds
+that work by itself
+whatever instruction is written
+and chat and some agent
+assigns that work
+and you must be thinking
+where did this system come from
+either agent was there
+or I am there
+where did this system come from
+this is called
+loop engineering
+now you understand
+why we discussed so much
+that this
+itself
+get out of this loop
+and put a system in its place
+which
+will get all my work done in my place
+all these concepts
+are called
+loop engineering
+now you understand
+write in chat and tell me
+did you understand
+did you understand
+oh wow
+beautiful yes yes
+ok ok great awesome
+clear
+yes
+oh wow
+ok ok
+so you understood
+whatever we discussed
+you understood
+what loop engineering means
+so let's go
+you understood
+this concept is very powerful
+I will do this work
+I will set up a loop
+I will tell him all the work
+he will get work done by himself
+he will tell agent
+that agent do this work
+then agent will check
+his result
+will record his progress
+then he will decide
+and he will get the next work done
+this concept is very cool
+just because of this
+because this concept is so powerful
+that if you can implement it
+properly
+in your company
+in your work flows
+whatever you are doing
+you can implement it
+then you think how much time you will save
+someone will be working on your behalf
+you have to give instructions
+you have to talk to the system
+system system
+and that system will work by itself
+will check
+and decide
+and will work by itself
+till your
+instruction
+which you have given to the system
+is completed
+so now you understood the power of loop engineering
+ok
+now let's go
+whatever we discussed
+is for conceptual understanding
+now tell me sir
+if I
+I am happy
+I have to implement loop engineering
+now tell me
+if I have to implement this loop
+in my company
+then how will I do it
+now let's go to next slide
+and next slide will be on this
+now all discussion will be on this
+now I have understood
+what is loop engineering
+what is loop, what is its power
+we have seen live demo where
+we have built it in live
+and we will discuss
+how it was built
+now we will see
+if from tomorrow
+you have to implement this loop engineering
+then how will you do it
+so to implement this loop
+you will need seven things
+seven things
+and first thing from that
+is
+first thing is
+the first thing loop
+will need is
+scheduled triggers
+what is this
+now see
+like you open a new chat
+if you open a new chat
+in chatgp
+if you don't give it the first prompt
+you are sitting in front of the computer screen
+will it give you the answer
+it will not, it means
+your agent
+must be starting work from somewhere
+so you were telling him
+agent, agent start working
+what is ml
+so he started working
+in loop engineering
+there are scheduled triggers
+basically this is the part
+which tells your loop
+start working
+so you will read its definition
+schedule triggers that do discovery
+and try on their own
+on a timer, a get event or a ci signal
+means
+there is nothing
+which tells your loop
+to start
+anything can happen
+we will discuss what can happen
+so anything which
+is starting your loop
+is scheduled trigger
+now we will see on the next slide
+what type of scheduled triggers are
+there are
+four main types of
+scheduled triggers
+first is
+heartbeat
+these are four types of loops
+first is heartbeat
+what will happen in heartbeat
+what is the trigger
+continuous short interval
+like I made a loop
+now that loop will work
+so I have set up the loop
+every 5 minutes
+every 5 minutes
+read my code
+and if there is
+any change in it
+then update it in my documentation
+so think about it
+these 5 minutes
+every 5 minutes
+every 10 minutes
+every 15 minutes
+every 20 minutes
+if your loop is running on time
+then we call it heartbeat loop
+now you can set
+any time in it
+1 hour, 2 hours, 2 days
+after a week
+after a month
+if your loop is running
+after a fixed time
+after 5 minutes
+after 10 minutes
+then it will be heart beat loop
+this is the first type of loop
+second type is cron
+what is cron trigger
+fixed schedule
+means you have set up a loop
+which runs on 9.15 everyday
+for example
+like I have set up a loop
+which runs on 9.15 everyday
+and it's work is
+that I have to read all my emails
+and whatever message I have received
+I have to read it all
+and I have to tell its summary
+that sir you have received 10 emails
+one is an email newsletter
+one is from your manager
+one is from your employee
+one is from your colleague
+give me its summary at 10 o'clock
+if your loop
+is running on a fixed time
+like at 9.15
+then that loop will be cron loop
+third type is
+hook loop
+what is hook loop
+you will see its event trigger
+on any incident
+on any task
+like I have done
+you all must have written a code
+suppose I have written a code
+now I have pushed this code
+on my github
+basically I have
+pushed the code
+which I had written in my laptop
+I have sent it in my github
+now I want
+that tomorrow
+I will write some wrong code
+and that also goes in my github
+so I have set up a loop
+that whenever I
+from my local
+from my laptop
+on github
+I will push the code
+and that loop will check
+my code
+and will tell me if the code is right or not
+what else
+example of hook loop
+whenever I get an email
+then tell me on whatsapp
+this also can be a hook example
+as soon as I get an email
+my loop will be on
+and I will get a message on whatsapp
+if your loop is like this
+which runs on an event
+so this is called hook loop
+and fourth loop is
+goal loop
+goal loop simply means
+iterates to a condition
+means
+I will simply tell him
+that this task
+has to be done
+till this task is not done
+you have not stopped
+keep working till then
+if your loop is like this
+which will keep working till
+if the task is not completed
+then we call it goal loop
+so
+the first building block
+of any loop is trigger
+so
+on the basis of that trigger
+which trigger you are using
+will decide the category of that loop
+if you are saying
+that my loop will run after every 5 minutes
+then it will be called heartbeat
+if it is running on fixed time then it will be called
+cron loop
+so this is called hook loop
+did you understand till here?
+write in the chat
+and tell me
+did you understand till here?
+then we will move to our next event
+to our next building block
+ok, yes, yes, clear, clear
+now we will move to our next
+building block
+we have learnt how to start a loop
+now what is the next building block?
+here you will see
+the next building block is memory
+I will give you a small experiment
+you
+open
+chat GPT in your browser
+and there
+in one tab
+chat on any topic
+on ML, machine learning, generative AI
+ok, you have chatted
+for a long time
+then open a new tab
+and in that also
+open chat GPT and ask it
+which topic I have talked to you last time
+then it will be 100%
+that it will not be able to tell
+that what we have chatted
+last time
+do you know why?
+because all our models
+they don't have their own memory
+model doesn't have any memory
+suppose if
+model has its own memory
+then it will not remember all the things
+you try this
+and you will feel
+this model is so intelligent
+and still
+it doesn't remember
+because it doesn't have any memory
+now your loop is also working
+ok, why did we do this side discussion?
+your loop is also working
+your loop is also running agents
+your loop is also running LLM
+that too intelligent
+you must have felt
+that this is such an intelligent model
+you have run the loop
+and it has done some work
+it has done work
+that loop stopped
+next day that loop started again
+and that poor guy forgot everything
+that he did last time
+why? because that poor guy
+doesn't have any memory
+that LLM doesn't have any memory
+so whenever you make a loop
+you have to give it
+a separate memory
+and how does that memory look?
+ok, that memory will look like
+a simple markdown
+you must have heard a name
+which is saved like this
+with the name .md
+markdown file
+it will be a simple file like this
+you can name it anything
+status.md, progress.md
+ok
+so why is this necessary now?
+you made some work with the loop
+made some work with the agent
+as soon as he went to the next task
+that poor guy forgot that he did the first task
+now when the next day
+the loop started, he saw
+did I do the work?
+do the task again
+then the loop stopped at the end of the day
+then the next day the loop started
+that poor guy forgot again
+did I do the work?
+no, I don't remember anything
+then he closed the task again
+your loop will do the same work
+again and again
+if you don't put this building block
+ok, so
+to save this gajni behavior
+so that our loop
+doesn't get into this gajni behavior
+whatever agent you are using
+what do you call it?
+agent agent, you don't have your own memory
+so do one thing
+I have made a file named
+.md for you
+whatever work you will do
+you write it in this
+ok, what to do in that work?
+like whatever you are doing
+write it here
+that user has given this task
+ok
+from that I am in progress
+means I am doing this work
+ok, and I have done this work
+you write it
+because you don't have
+your own memory
+so you write it in this file
+now what will happen with this?
+now this file is saved in your laptop
+the next day the loop will start
+that LLM forgot everything
+that poor gajni guy forgot everything
+but this file is in your laptop
+and the next day
+the loop started
+so he read this
+and he remembered
+that I have done this work
+I have done this work
+I was doing this work
+and I have to do this work
+so when he started the next day
+the loop, where did he start?
+from this work
+no, he saw this work
+that it is done
+so from this work
+yes, he saw this
+so this is in progress
+means last time
+when this loop was running
+I was doing this work
+so when this loop was running
+he started working from here
+and suppose
+he started this loop
+and he did this work
+then what will he do?
+he will pick up this task from here
+and write it here
+from here
+that this is also done
+so that I don't do this again and again
+I wrote this also
+so you understand
+this is the benefit of
+giving a file to your agent
+to his loop
+so that he can treat it like a memory
+now you must have understood
+now we will move to the next building block
+you gave me memory
+what was the first?
+you started the loop
+you gave your agent memory
+now we will move to
+the next building block
+which is called sub-agent
+now think about it
+you gave him some work
+that
+I am in a hurry
+I have received 10 emails
+do one thing
+go quickly and read my emails
+he went
+he read the first email
+then he read
+the second email
+then the third email
+then he read the fourth email
+then the fifth email
+then the sixth email
+then the seventh email
+and till he read
+your BPI is getting high
+why don't you do everything in one go
+but what can he do
+he can do one task at a time
+your main agent
+he can do only one task at a time
+he is reading the first one
+then he read the first one
+then the second one, then the third one, then the fourth one, then the fifth one
+then the sixth one, then the seventh one, then the tenth one
+now is this
+the right way to read
+these 10 emails
+no, they are so intelligent
+but still they are doing the work
+sequentially
+first step, then second step
+then third step
+so as we felt
+that this work
+it can be done in such a way
+that read 10 emails at a time
+so how much time will we save
+so in one email
+you will read 10 emails
+where you are taking 10 minutes
+now you are taking only one minute
+so how much time will you save
+so this thing
+this parallel
+this is called
+work in sequential
+work in one sequence
+first step, then second step, then third step
+now this work was getting very late
+this solution came
+which we called sub agents
+means
+sub agent means
+I will explain in simple language
+you had one work
+you told the main agent
+write my code
+and then write his test case
+then run it
+then push it on my GitHub
+now
+what will happen first
+he will write the code
+then he will write the test
+then he will run it
+and then he will push it
+but what happened
+with the help of sub agents
+what happened
+your main agent
+can launch
+its own small agents
+like you
+did work for chat gpt
+you gave work to your agent
+you gave him 10 work
+this agent
+made its own small agents
+and gave them one work
+you gave him first work
+then second work
+made another agent
+which name is sub agent 3
+now think
+the work you were doing in 10 minutes
+will happen in 1 minute
+so this concept
+is called
+sub agents
+the work
+which is doing in parallel
+sequence
+we can do it in parallel
+so how to implement it
+its name is sub agents
+now what happened
+when you put sub agents in your loop
+now what happened
+you told your loop to read 10 emails
+so he felt
+he is telling to read 10 emails
+I can do one work at a time
+I will launch 10 sub agents
+first sub agent will read first
+second sub agent will read second
+third sub agent will read third
+fourth sub agent will read fourth
+so 10 sub agents
+launched at one time
+read 10 sub agents
+and gave you summary
+so this was the summary
+so you thought your work is easy
+this is the benefit
+of implementing sub agents in your loop
+and second benefit
+is
+that
+not everyone see their own bad
+but others see bad
+they don't see themselves
+so LLMs have the same behavior
+if you have
+generated a code from LLM1
+and you will tell it
+LLM1 check if there is any
+mistake in the code
+so what will it do
+even if it sees error
+but it will not be able to catch it
+so because
+it was not able to catch it
+it is pushing the wrong code
+it wrote the wrong code on your data
+you are being told something wrong
+so it was a solution
+so what happened
+AI researchers told us
+that you should take help of sub agents
+so what will happen
+so what they said
+that you should write the code from LLM1
+and
+launch LLM2
+sub agent
+and tell it
+that LLM2 verify this code
+now because
+LLM2 has not written this code
+so it will
+find its error
+and tell you
+that there is an error
+don't push it on the data
+so this is the benefit of sub agents
+that you can do this work
+very fast
+and you can launch multiple sub agents
+and verify this work
+from other LLM
+now we will move to
+next slide
+so far everyone has understood
+so now you can write
+in chat and tell
+ok
+now we are in the fourth
+the name of the fourth
+building block is work trees
+now what is this
+work trees
+we started our loop
+we gave our loop memory
+we launched sub agents in our loop
+now you thought
+this work is very nice
+I will launch 10 sub agents
+and tell 10 to write 10 codes
+for me
+and my 10 code files
+will be made at one time
+you liked this concept
+wow this concept is very good
+let's see its reality
+you told my agent
+to launch 2 sub agents
+and get my code written fast
+he also listened to you
+and launched sub agent 1
+and also launched sub agent 2
+now what happened
+the work he gave to sub agent 1
+sub agent 1 saw
+for this I need
+3.1 version of python
+he quickly
+installed 3.1 in your system
+and then he went to write the code
+what?
+he went to write the code
+by then sub agent 2 was also launched
+then he also saw
+for the work he gave to sub agent 1
+he needs 3.2 version
+and what he did
+he installed 3.2
+to get his work done
+he installed 3.2
+and then he went to write the code
+by then he wrote the code
+by then he said
+I have 3.1
+according to this
+what is in the system
+3.1
+he ran the code
+as soon as he ran the code error came
+why error came?
+error said
+to run this code you need 3.1
+and your system has 3.2
+so he saw
+where did 3.2 come from
+I had done 3.1
+so he installed 3.1 again
+and till this work was done
+he also wrote the code
+he ran the code
+then he also got error
+why error came?
+his error said
+you need 3.2 to run this code
+but
+this one installed 3.1
+again
+and according to this agent
+what should be in the system
+3.2 because he installed 3.2
+but he doesn't know
+so in this code base
+another agent is working
+who installed 3.1
+so he got error
+so when he got error
+he saw who installed 3.1
+I installed 3.2
+so he installed 3.2
+then his code got stuck
+to run his code he did 3.1
+so you understand
+we wanted the work to be in parallel
+but instead of that
+he is messing with his work
+he wants 3.1
+he is installing 3.2
+he wants 3.2
+he is installing 3.1
+so the work that should have been done in 10 minutes
+they are fighting and doing 20 minutes work
+so because of that
+you thought
+my loop will run in parallel
+and he got the work done
+basically both your agents
+started to mess with each other
+so we needed
+that solution
+so what did AI researcher give
+AI researcher said use git work tree
+why are you not using git work tree
+now you know git work tree
+so what happens in git work tree
+what you do
+whatever your code
+you will make a copy of this code
+copy 1
+and whenever
+you will launch a sub agent
+you will tell him to work in this copy 1
+ok
+then
+the main agent told him to launch another sub agent
+he said yes
+so he launched
+sub agent 2
+now he also needed a copy
+so he said this code will not change
+instead
+another copy of this will be made
+copy 2
+and in that this sub agent 2 will run
+ok
+you are thinking
+basically you are thinking
+where both these sub agents
+were working on this code
+but now what happened
+now this sub agent 1 has
+its own copy of this code
+a whole folder is made on your local pc
+in which sub agent 1 is working
+in the same way
+sub agent 2 is working
+in sub agent 2
+ok
+now these two sub agents must
+are in their folder
+this one installed 3.1
+this one installed 3.2
+this one installed 3.2
+wrote its own code
+and tested it
+this is the benefit
+whenever you are doing coding
+and you need sub agent power
+you want the work to be parallel
+and verified
+then you use git work trees
+ok
+so you make a copy for agent A
+and give it to agent A
+you make another copy for agent B
+and give it to agent B
+agent A does not fight with each other
+it works in its own folder
+or in its own folder
+so because of this
+your work at one time
+you can do two jobs
+one more sub agent is launched
+and third job will be done
+one more agent is launched and fourth job will be done
+one more agent is launched and fifth job will be done
+so because of this one work is done parallel
+so this is the benefit
+of using git work trees
+ok
+so we are done with the next block
+now the next block
+is called skills
+see what skills mean
+what does skill mean
+any quality
+now we have agent
+he does not have any quality
+so the quality I have
+for example I have a coding style
+now I want whenever
+my coding agent writes code
+he writes in my style
+so what will I do
+I will write it in a written form
+in a written form
+in a markdown file
+I will write
+and give it to my agent
+and I will tell that agent
+that bro
+you have to work this way
+you have to work this way
+you have to write code this way
+or I have made my agent
+now I want
+that
+I will tell him a software
+which was launched yesterday
+now it was launched yesterday
+it's name is
+kalsoftware
+and it was
+launched yesterday
+so we named it kalsoftware
+so your agent doesn't know how to use this software
+so what will happen
+this software
+for this you will write
+a file called skill.md
+in which you will explain
+how to use this software
+so let's start
+first open this
+this is the first step
+this is the second step
+this is the third step
+and you will give all these files to your agent
+now your agent
+he doesn't know
+but he will read
+this file
+and he will understand
+that this is kalsoftware
+and he has to use it
+with the help of this step
+so this is a simple markdown file
+in which you write
+the name of this skill
+and in the description
+you write when to use this skill
+and after that
+you write in detail
+that this is the first step
+this is the second step
+don't do this, don't do that
+edit this file, read this file
+don't touch this file
+don't work outside this folder
+whatever skill you want to give
+whatever style you want to give
+any software access
+how to use this software
+how to use this framework
+write all these in a simple file
+and give it to your agent
+now what is the benefit of this
+that with the help of this skill
+you can make your agent do any work
+with the help of this skill
+whether he has seen that work in his first life
+during his training
+or not
+but still you can make him do that work
+so this was our 5th block
+after this
+comes the 6th block
+which is plugins and connectors
+for example
+you have designed a loop
+which runs every day
+on 8.15
+so what happened on 8.15
+your trigger is done
+now what is the work of this loop
+that you told your agent
+that you have to read my email
+he understood that
+you have to read the email app
+this user is telling me
+that you have to read the skill file
+gmail
+skill.md
+via skill
+that you have to read my
+email like this
+and categorize it like this
+keep these emails up
+ignore these emails
+he told everything
+when you run your loop on 8.15
+you thought that
+he will give you the answer
+but he started
+he read your skill file
+he understood that you have to read the gmail like this
+but when he wanted to open
+your gmail
+he got an error
+what was the error
+agent you don't have
+access to this gmail
+you have to login
+then you will get access to this
+so this loop
+which we were designing
+now we have the problem of login
+what is the solution of this
+our plugins and connectors
+basically
+what will you do
+if you want that agent to read your mail
+then you have to give him
+access to your gmail
+you have to give him access to your email
+so what will you do
+your gmail mcp server
+you must have heard this name
+model context protocol
+don't go into the definition
+so with the help of mcp
+you will login
+your gmail
+once
+once
+you have logged in your gmail
+now this login
+will be with your agent
+and with the help of this login
+whenever you will ask him
+go read my gmail
+I didn't get any mail
+then he will use this login
+access
+to read your gmail
+so this is our
+building block 6
+basically
+you can give your agent
+any external software
+it can be your gmail
+your whatsapp, your telegram
+if you want to give him access
+I want my agent
+to whatsapp me
+my agent to reply to my telegram
+so you have to give him access
+give him access
+so this is our
+plugins and connectors
+and the tool
+you give him access to
+is called mcp
+so this is our
+building block 6
+with which we gave
+our agent access to
+any external software
+now we come to our last
+and in this
+you started your loop
+now whatever you will start
+you have to do it
+so its name is
+verifiable stop condition
+means you started your loop
+now it will stop
+so at which point
+the loop will stop
+its name is
+verifiable stop condition
+you will say
+stop condition is understood
+that the condition in which
+you have to stop
+what is the meaning of verifiable
+means
+you started your loop
+you will say this is a very good concept
+I am doing a great job with this
+what did you say to the agent
+you said make the app better
+make my app better
+now the agent is confused
+in the app front-end comes
+back-end comes, database comes
+cloud comes, LLN file is separate
+chatgp's file is separate
+cloud's file is separate
+who should be made good
+then he said
+when to stop
+user didn't tell
+then he
+messed up the back-end
+then user didn't tell
+then he
+messed up the cloud
+then you messed up
+your database
+because you started the loop
+but didn't tell to look
+so you didn't tell
+so because of that
+front-end editor
+edited in back-end
+cloud, database
+and messed up the database
+why
+because you didn't tell
+you wrote so unclear
+make the app better
+he didn't understand
+what to do
+on the other hand
+what is a good verifiable stop condition
+for example
+all test in
+pass exit 0
+means all test
+in my test folder
+run it
+and pass all
+so think
+let's say 100 test cases
+it's a big database
+and 100 test cases are there
+he ran the loop
+90 test cases passed
+then he saw
+user said all should work
+then he corrected 91
+92 test cases passed
+then he added some code
+93
+100 test cases passed
+then he saw
+user said
+all test in
+pass exit 0
+means when my target
+was to pass all test cases
+and my 100 test cases
+passed
+then he knew that the user
+who worked it, it's done
+so you understand
+that verifiable stop condition
+means
+you have to write prompt
+like this
+you have to give instruction to model
+so that he can understand
+when to stop
+now these 7 things
+first we started the loop
+then gave memory
+then what we did
+third thing we did
+we got subagents launched
+to work parallel
+and second to verify
+then we came to skill file
+after skill file
+we came to plugins and connectors
+after plugins and connectors
+we came to this
+one point is left
+now we discussed work trees
+and then the last point was
+that whatever started will end
+so writing a verifiable stop condition
+so these
+7 building blocks
+what you need
+to run any loop
+if you implement
+in your company or work force
+loop engineering
+you just have to implement these 7 things
+and join them together
+and your well engineered loop
+will be ready
+so now
+we saw in theory part
+how to run
+loop
+now after this
+now if you see carefully
+you will feel
+what will you feel
+these are 7 building blocks
+how will I make memory
+how will I launch subagents
+this is very difficult
+I will have to write skill file
+I will have to tell when to stop
+so as you feel
+these are 7 building blocks
+who will implement them
+then I will join them
+then tell when to start and when to stop
+so companies also felt
+that these are 7 building blocks
+in loop engineering
+this is difficult
+my user
+will not use my software
+because he has to do so much work
+so companies
+came up with a smart way
+they said you want loop
+you said yes sir
+so they said if I do
+I will implement everything for you
+and you have to write only 4
+and everything will be set up
+so we said yes sir
+this is very good
+if you can do this then do it
+so same thing companies did
+you must have heard this name
+open AI codex
+open AI codex means
+open AI company
+their coding agent
+and then you must have heard
+the name of your cloud code
+one coding agent
+what companies did in this
+they made small slash commands
+slash command means
+you put a slash and write goal
+ok
+now you feel
+this goal we read somewhere
+in the first building block
+in schedule triggers
+the fourth was goal
+so what we read there
+goal means
+keep working until my work is done
+so companies said
+you don't need to implement anything
+just write this much
+backslash goal
+and here in your simple language
+like you speak in natural language
+write simple here
+100%
+test case pass
+and rest
+I will handle
+all the work of running this loop
+you don't need to do anything
+so you said this work is very good
+I was scared in 7 building blocks
+this work is very easy
+so I wrote goal
+and a nice prompt
+and my loop worked
+we will see its demo
+let's discuss it quickly
+then we will go to its demo
+then
+in automation tab
+you set goal
+but you said company
+what about other loops
+I read 4 types of loops
+this is one type
+so company said don't worry
+so in automation tab
+we made a simple tab
+open in codex
+you will go to codex application
+and see what is there
+you made it
+go to it
+such window will open
+chat
+just write this loop on 9 and 15
+that's it
+in natural language
+as you chat on chat
+in simple language
+so this loop should run on 9 and 15
+two subagents should be launched
+first subagent will do this
+and enter
+rest all work
+of running that loop on 9 and 15
+your software will run
+in the same way
+codex implemented this
+same as in cloud code
+it has goal command
+it has loop command
+it has hooks
+remember hook
+whenever my code is on the web
+whenever I get an email
+then do this
+then do this
+same as loop
+means set a loop
+that's it
+so companies
+have already implemented
+all these things for you
+so that
+they can make your work easy
+same as
+we had agents
+subagents
+you can define them in simple language
+tell a name
+give a description
+give isolation
+like work tree
+write in simple language
+whatever you want to write
+write in simple language
+you don't need to do anything complex
+write in simple English
+rest all work
+we will handle
+so this slide
+we will see
+a live demo
+of all this
+it will be a quick demo
+so let's go
+in codex
+so this is codex software
+that we were talking about
+before doing this
+tell me in chat window
+that you understood
+all the building blocks
+that we read
+then we will see our demo
+write in chat window
+quickly
+yes
+clear
+yes
+ok
+so you understood
+now
+here
+we are in codex
+so I am closing chat window
+now just see on screen
+you can see
+chat gpt codex
+this is chat gpt codex software
+ok
+you can see a tab here
+where my cursor is written
+scheduled
+if you click on this
+you will open some interface
+like this
+what you will do here
+you said sir
+you said sir
+I can write
+so here
+where my cursor is written
+you will see create option
+when you click on create
+you will see create with chat gpt
+you can do it manually
+if you want to set up
+any automation manually
+then also you can do it
+but why to do it when you can do it
+so here you will see a simple option
+create with chat gpt
+click on it
+and as you click
+you can see this is chat gpt
+same as chat gpt
+you can write anything
+and from here you can
+enter your chat gpt
+here they have written
+a prompt
+we will close this prompt
+now you will remember
+that in the starting of the session
+we wrote some words
+some lines
+and as we wrote those lines
+some code was running
+and the documentation was updated
+now we will open
+here you can write anything
+for example here I will write
+set up a loop
+at 9.15 am
+which will
+which will
+read
+my current
+code changes
+and then tell me
+its summary
+now anything
+you want to set up a loop
+just write it in simple language
+and the entire chat gpt codex
+will handle it
+now we have already
+done a demo on it
+now we will open the same demo
+and see
+what we actually did in that demo
+so you can see here
+this was the demo
+which we built in the starting
+now you can see
+it is loading
+yes
+it is loaded
+now you will remember
+this was the demo
+which we built in the starting
+of the session
+so this was the simple instruction
+which we gave to codex
+and now we will read what was in it
+what I said in simple language
+that you will see
+this folder
+you have seen the name
+this was the folder where we demoed
+now see
+I said in simple language
+using codex automation
+set up a loop
+which should read the latest code
+of this folder
+then I told it
+then it should read the documentation
+which is in this folder
+then I told it in simple
+if the documentation does not reflect
+true nature of the code
+means if the documentation
+which is written in the code
+does not have an explanation
+if the documentation is saying something else
+and my code is doing something else
+then update my documentation
+otherwise do nothing
+and if the documentation is saying
+what the code is doing then do nothing
+in simple language
+then I said run this loop after
+every 5 minutes
+after every 5 minutes
+run this loop by yourself
+then what it did
+whatever simple instruction
+I gave it
+it took 55 seconds
+it ran the command by itself
+it saw
+which files are in this project
+opened it alone
+then it saw that there are two folders
+code and docs
+and the user told me to compare these two
+if the documentation is old
+then update it
+so it made a simple
+automation which is named
+sync docs with code in the local
+engineering demo
+that's it
+this was the lecture
+if we summarize it
+then this was its live demo
+which we saw in the starting
+that my documentation
+is being updated by itself
+and the loop behind it
+which we were feeling so complex
+how to make this loop
+when we saw the building blocks
+then I made it in simple
+English language
+and it also set up the loop
+now this
+loop setup
+if I open the loop and show you
+then if you go to the schedule tab
+then you will see all your loops
+and automations
+in that you will see sync docs with code
+in the loop engineering folder
+if you open it
+then you will see
+let's talk about it
+when your loop is running
+then your agent will also run
+that agent should give some instruction
+he should tell you what to do
+so that instruction
+is telling you
+we wrote it in simple language
+now it may be
+someone's English is weak
+or he wrote some grammatical
+incorrect words
+or it may be that you are
+able to explain
+and he doesn't know exactly what to say
+so whatever prompt you gave him
+he will understand it
+and write a good prompt
+for your agent
+you will see
+that he wrote it in simple
+ok
+he wrote the prompt himself
+after that you can check
+all the details here
+run sync new task
+means every time it runs
+then a new chat will open
+what is the name of the project
+which model will be used
+to run this loop
+you can choose
+I have all these models
+if my task is very small
+like our documentation update task
+then you can use this task
+gpd 5.4 mini
+if your task is very complex
+you have to read 5 files from here
+10 files from here
+all agents have to be launched
+then work tree
+you have to use skills
+so you have
+you made a loop
+now you can set it
+as you like
+ok
+then its frequency
+means when will this loop
+run
+so here it is written custom
+you can decide
+it will run after every hour
+every day, weekdays, weekly
+if you want every 5-10 minutes
+then click on settings
+here setting will open
+what is the frequency of minute
+what is the interval of 5
+means after every 5 minutes
+run this loop
+and this was a simple automation loop
+which we saw in demo starting
+and now we understood
+how this loop works in codec software
+you will ask
+how to run this loop
+so you are seeing a button here
+at the top of this side
+if you click on this button
+then this loop will be on
+and after every 5 minutes
+a new chat will open
+it will be prompted
+and whatever task you have given
+will be completed
+so easy is
+to implement the loops
+and do everything
+ok, if you want to see its demo
+then here as we clicked on run now
+so you want
+you have set up your loop
+run after every hour
+and after every hour
+read my emails
+but I want to see a demo
+that my loop is working fine
+I will click on run now
+and for now
+it will run my loop once
+and then I will see
+that the email is not working
+I forgot to give the access to mcp
+then I will put the access to mcp in my loop
+and I will fix my loop
+if you want to delete the loop
+then click on delete
+so easy is
+to set up the loop in codex
+write it in simple language
+and it will
+set up your loop
+so you understood
+write it in chat
+some questions are coming in chat
+you will get the answer
+because we have saved
+slides for you
+yes yes yes
+ok ok
+yes
+ok ok
+so you understood
+how to write the loop in simple language
+and how to set up it
+ok
+now we have seen here
+now sir you have shown
+here
+the automation tab
+the schedule tab
+that demo was
+where you can set up the automation
+in your language
+call it loop, schedule
+and codex is called
+automation tab schedule tab
+whatever you want to call it, the names of the concepts are different
+the concept is the same
+sir you said that
+we will see the goal command
+so to implement the goal
+so
+as we have seen here
+in this software
+that in simple language
+we will set the programming
+now we will see in VS code
+in terminal
+so that the programming touch comes
+that if we have to set up
+goal from our terminal
+how to use it
+so this is our same window
+simple main.py and main.md
+here
+ok
+after that
+here we will go
+open our terminal
+our simple terminal is open
+here we have called our codex
+codex brother come
+we have called codex
+codex will be available in some time
+here codex is here
+now here
+ok
+we have read some features before
+what we have read
+hook, sub agents
+then goal command
+let's see a demo of that
+what is the hook
+we have read
+what is hook
+that in some event
+some work will happen
+and after that my loop will run automatically
+now I will run a loop
+ok
+that loop will come
+in hook category
+and we will discuss the loop setup later
+now I have said simple
+hi
+this is rupinder
+keep an eye on the screen
+you will see the demo of hook
+I have entered
+and this
+see this
+now you
+when you open your local codex
+you will not get this written
+you will never get this written
+that welcome back rupinder
+let's teach hooks to the class
+I have set up this hook especially for you
+and after that
+you will see what setting
+this is written
+so here you will see
+welcome back rupinder
+let's teach hook to the class
+you will see this hook is running
+then I will
+close this hook
+ok
+and as I will close it
+my hook is closed
+and now chatgpd codex
+has answered me
+hi rupinder what do you want to work on
+so this was your hook demo
+so what is hook?
+if your loop is running
+on any event
+then we call it hook
+now let's see
+what I have set up
+now I will show you another message
+I said hello
+I said hello
+now my loop is not running
+now my hook is not running
+because I have set up hook
+now I will show you
+the demo of hook that we saw
+so I will show you
+how the hook was running
+here
+if you want to set up hook
+in any of your folder
+then simply make a .codex folder
+like I am using codex
+so I will make a .codex folder
+if you are using cloud code
+then make a .cloud code
+I have made a .cloud
+.codex folder
+there will be a file named hooks.json
+we will click on that
+oh what is this
+this is a scary thing
+now
+you will be scared
+see
+this is
+the same thing
+that we have written on screen
+now I will tell you
+this hook is not written by me
+I have told codex
+to write a hook for me
+that's it
+and that
+all the programs
+that you see on screen
+that is written in json file
+codex has written all this for me
+so there is nothing to be scared
+that I will remember all this
+write this hook like this
+then open this
+then close this
+then write this in command window
+as you are chatting with this
+make a .codex folder
+and tell codex to set up a hook for you
+for anything you want to set up a hook
+now you will define whether the setup is working or not
+now we will go to its explanation
+we will do a lot of explanation
+we will not go deep
+so that you can understand
+so you have seen a simple hook
+we have taken a variable
+inside that you can see
+a new variable session start
+all your hooks
+will be defined below the hook
+then below that
+we have told session start
+session start means whenever
+session starts
+then all my hook loops
+will be defined below
+this session start
+ok, understood
+what is hook mean
+inside hook you have to explain
+all your hooks
+write in detail
+and inside that you don't tell the category
+that at the start of session
+at the end of session
+at the push of my code
+remember we discussed that whenever the code is pushed
+so here I will write simple
+whatever codex name it has given
+code push to get up
+whatever name it has given I will define it
+and inside that I have written
+type that whenever my session
+starts
+then this loop is at start up
+whenever it starts
+you must have seen this demo
+which I have shown below
+you will see
+I will open the screen
+so the first one
+which I sent to me was Rupinder
+then that loop was running
+but when I sent hello then that loop was running
+why not
+because I had set up
+that the start up of session
+when my new session
+starts
+then that loop should run
+and when session starts you define
+how your loop looks
+whatever you want to be written
+you define here
+for example if you are Tony star fan
+hello sir, jrbc is active
+lets play and rock and roll
+you can write anything
+if you want to write a message
+you can do that
+if you can define here that whenever my session starts
+tell me the summary of the last session
+you can also set up this
+how good it will be that you don't need to read the last session
+chatgp is seeing it
+that session has started
+tell the user everything about the last session
+here I have
+this one
+I had set up a hook
+whatever is my code
+whatever is my documentation
+I have set up a hook
+whenever I start my code
+my first message should go to it
+and then all that I have done
+in the chat
+you can also set up this
+so basically whatever is your requirement
+you can write it in simple language
+and tell me here
+and it will set up for you
+in the .codex folder
+if you want to set up yourself
+then go to their website
+and see there
+how to do things
+like the loop that starts at the start
+should come under this
+the loop that starts at the start should come in the start up
+you can also read from the website and define yourself
+and if you don't want to define yourself
+then you can write a simple prompt here
+and tell chatgp or codex
+to set up a hook for me
+so this was our hook demo
+now we have read the hook
+now we have read one more thing
+remember subagents
+they are coming again and again
+subagents work in parallel
+verify the work
+now you will see in this .codex folder
+I have made another folder
+called agents
+you must have understood
+what will happen in agents
+agents will be our agents
+remember we discussed there
+tell the name, description of the agent
+and then tell whatever work you want to do
+so I have written some agents for you
+we will see live demo
+of these agents
+our main agent
+our loop
+will launch
+these agents
+verify the work
+and give us the last answer
+we will do all the work
+then we will see the demo
+let's read in a bit
+how to define agents
+so here we have 4 agents
+first agent is code formatter agent
+second agent is code writer agent
+doc writer agent
+and fourth agent is test writer agent
+now you can see
+in very simple language
+we will understand it
+let's see code writer agent
+let's see what is in code writer agent
+for some time
+we will move it down
+so that the whole screen can be seen
+what is in code writer agent
+so you told the name
+what is the name of this agent
+what is the description
+means this agent
+when it will work
+or what is this agent
+doing
+that's it
+tell in one line
+writes high quality, idiomatic
+maintainable, code following
+project convention
+whatever rules you have set up
+according to that
+this agent
+writes high quality code
+so if someone else is
+reading it
+then he will understand
+what is in code writer agent
+this is the benefit
+of writing in this format
+now you understood the format
+that he will understand by name
+and description
+that agent is doing
+now he doesn't need to read everything
+in the first line you told
+ok
+then define
+you are an expert, software engineer
+and code writer
+whatever you have written
+what is this
+code writer
+software engineer
+you told
+your job is to write code
+you told it well
+then when writing code
+you must
+keep these things in mind
+then what did you tell
+you told further
+that whenever you write
+code
+I need output in this format
+write code directly in file
+don't explain code
+just summarize
+after that if follow up work
+is needed, if next work is necessary
+like writing test
+type and updating documentation
+then do that
+whatever depends on your definition
+whatever you define
+after that we discussed
+in sub agents
+that you can define style rules
+if I want my coding agent
+to write code in my style
+remember we discussed
+that will be implemented from here
+that you tell your style rules
+after that you can tell
+that you have to touch this file
+not this file
+whatever you want to tell
+you can tell in simple language
+that this is called agents
+that's it
+when we were studying
+how much we felt
+how to write it
+how to launch it
+I don't have any information
+so companies have made it very easy for you
+that all these AI domain
+it is very easy
+that you write in simple language
+in agents folder
+and I will handle
+all the work
+the way we are writing code
+one we have made a code formatter agent
+what will be the work
+formatting of code
+that is space is there
+is there any extra space
+that is doc writer agent
+that I have written code
+my agent has written code
+then test writer agent
+that I have written code
+now you write test
+that's it, it is so easy
+like test writer
+that you read the code
+identify the expected behavior
+how the code should work
+and write the test
+that's it
+and then you explain
+whatever method you want to write
+that you are a test author for this repository
+you should be focused on this
+this will be the way to write test
+this will be the way to answer me in output
+then you write
+that you have to read this file
+not to read this file
+you have to write here
+write your memory here
+whatever you want to write
+write in simple language
+so this was
+simple method to define agents
+or sub agents
+now we have seen codex desktop
+automation setup
+we have seen books
+demo of that
+we have seen agents
+how to define agent
+now tell me till here
+if you don't understand then ask
+if you don't understand anything
+then tell me
+ok, one question is coming
+this is not skill
+latest question is coming
+if you want to explain skills
+your skills
+then the difference between skills and agents
+is that
+this is our agent
+our codex
+our agent
+our coding ID
+if you have
+this file in agents folder
+then it will read it as agent
+ok
+if I make it
+a new folder
+in codex
+called skills
+whatever I add in this folder
+for example I have added skill here
+gmail
+reading
+skill.md
+that's it
+now whatever I write here
+whatever will be in skills folder
+your agent will see it as a skill file
+whatever will be in agents folder
+it will see it as
+agent
+ok
+the method of writing skills will be same
+you will define name
+what is the name of skill
+description of what is in this skill file
+that's it
+in simple language
+you will explain skill
+for example you made a website or software
+your agent doesn't know how to use it
+so you
+copy paste it
+here
+you will define in skill
+that name is
+new software
+reader
+that's it
+after that
+this new software
+works with me
+you write it in simple language
+in english
+then you define
+my software has to be opened like this
+my software has to be edited like this
+my software
+has to share my files
+like this
+message to other user like this
+you write it in simple language
+here
+after that you just come here
+and tell your main agent
+that I have saved a skill file
+read it
+and start working with my software
+that's it
+so this is the benefit
+of agent and skills file
+this is good that we have seen
+skill file
+as we were defining agent
+we defined skills
+so any more doubt
+?
+?
+?
+?
+yes, there is a question
+there is a folder of mcp
+yes, mcp
+as we have seen hooks.json
+many software
+have mcp.json file
+in that mcp.json file
+you can give
+any access
+I want my agent to access my gmail
+I want he can message me on telegram
+I want he can search internet for me
+so whatever you want
+to give him
+any software access
+or any framework access
+you just make a simple mcp.json file
+and you can give him
+your access
+to your agent
+to all your software login IDs
+as we have seen hooks.json
+same way
+mcp.json file
+?
+?
+?
+?
+?
+?
+?
+about one sub agent
+if and sub agent
+in simple language
+if your sub agent
+wants python 3.2
+and second sub agent
+wants python 3.1
+then how are these two
+working in copies
+basically what happens
+whatever your code base
+I will draw it
+whatever your code base
+main original code base
+you will not touch this
+like when you launch sub agent 1
+you will make a copy
+of this original code
+on your local laptop
+you copy one folder
+in other folder
+same way your whole code base
+will work in this folder
+which is your main code base
+copy
+same way for sub agent 2
+you will make a new copy
+called copy 2
+and through this
+you will make sub agent 2
+work in this
+because this folder
+is existing on your laptop
+and this folder is also
+existing on your laptop
+so its work is not bothering this
+and your main original code
+is also same
+and no one is bothering this
+so this is
+the concept of work trees
+and this is called git work tree
+this concept is called
+git work trees
+if you want to read about this you can google it
+in detail
+now we have seen
+the desktop
+codex desktop
+live demo
+we have seen the tools
+agent
+mcpq
+we have 9 minutes left
+now we will see
+next thing
+which we have not done yet
+is goal command
+so what we have said
+simple you will write slash
+as soon as I write slash I will put G
+as soon as I write G
+it will tell me that its goal command
+I entered
+this is goal
+after that
+whatever I want to do with this
+for example add
+now we will put
+subagents in this
+lets see the demo of subagents
+launch subagents
+now you will see
+in simple language
+how I will give it simple command
+and these agents
+which we have defined
+we will use them
+to write code
+lets see the live demo
+launch our subagents
+then how I will call subagents
+you will write add the rate
+as soon as you write add the rate
+you have to write your subagents name
+like our code writer
+so I will write code
+as soon as I write code
+all the subagents will be visible
+I will write code writer
+then you will enter
+and it will
+take all the path
+where the subagents are
+in your codex folder
+this is the benefit of
+making a folder named .codex
+many of you might be thinking
+why I didn't make
+this agent folder outside
+why I didn't make skill folder outside
+if you made it outside .codex
+then you have to copy it
+and then you have to tell codex
+that I have made such a subagent
+for you
+I will make skill file for you
+but because everything is in
+.codex folder
+then it is reading everything
+and accessing everything
+now I will launch a subagent
+this to write
+to write
+to write
+calculator
+calculator.py
+file inside which folder
+inside which folder
+you will copy its path in this code folder
+you will give it a path
+after that
+we have written the code
+what will the first subagent do?
+it will write the code
+now we will launch the second subagent
+launch another
+sub agent
+whose name is
+code formatter
+yes
+code formatter agent
+I entered and it wrote
+launch another sub agent
+to verify
+the format
+of this
+calculator
+.py file
+we will take a very simple example
+so that even the basic student
+in this class can understand
+what is going on here
+now we have written the code
+and also set up its format
+now what will happen after this?
+now I will launch another sub agent
+sub agent
+then what will be its name?
+test writer
+test
+agent to write
+test for this new
+code file
+now we have also written the test
+now what happens after test?
+our
+calculator.py file is very simple
+so obviously its tests will also pass
+so if you want it to run the test
+then you can also say this
+run the test also
+we explicitly said
+run the test also
+we have also said this
+our code is also done
+our code format is also checked
+our code test is also written
+our code test is also run
+now what will happen at last?
+launch
+another
+sub agent
+add the rate
+one thing is left
+we have to update docs
+so we called doc agent
+come here
+here it is
+launch another sub agent
+to update
+the documentation
+that's it
+done?
+now in simple language
+I have written in front of you
+launch one sub agent
+and get my code written
+launch another sub agent
+go and check if it is correct or not
+he checked
+third sub agent did
+he also wrote test for that code
+fourth sub agent did
+I wrote the code
+he updated the documentation
+so all the work
+will be done in one go
+now we enter it
+and just see it
+let's wait and watch
+till then
+here
+if you have any questions in chat window
+till it is running
+keep an eye on screen
+and tell us in chat window
+if you have any doubt
+which is not covered till now
+we will cover it
+we will do this session in 10-15 minutes
+are you bored?
+write in comments
+are you bored?
+till then it is running
+answer this
+are you bored?
+are you bored?
+no no
+on the contrary
+it is fine
+it is fine
+it is fine
+it is fine
+no no
+it is fine
+let's go
+it is good
+if you like teaching style
+it is good
+it is good
+it is good
+it is good
+it is good
+it is good
+it is good
+it is good
+it is good
+till then
+I told you
+that I had to do 4 things
+first I wrote the code
+then I checked the code
+then I checked the formatting
+then I checked the formatting
+then I asked him to write the code
+then I asked him to run the test
+then I asked him to update the documentation
+then I asked him to update the documentation
+I had to do so many things
+now what I did
+I wrote one command in simple language
+and wrote it in goal
+what is goal?
+till then keep working
+till my task is completed
+this is what goal means
+till the time
+this task is completed
+till the time
+this task is completed
+till the time
+this is working
+we have 2-3 topics
+we will do it in a minute
+now
+we will go to our slides
+till then we will leave it in the back end
+we will discuss it later
+let it run in the last
+now you must have heard everything
+that subagents do this
+subagents do that
+subagents do this
+we can set up this and that
+we can set up this
+you must have heard everything
+you are feeling good
+now you have made a loop
+now that loop
+can fail due to these 6 reasons
+now why it is needed to read
+so I will tell you in simple language
+if you know
+your loop
+can be bad
+due to one or two reasons
+so you will set it up first
+so why you have to damage it first
+let's read it first
+there are 6 ways
+due to which your loop
+can misbehave
+means whatever you want to do
+it will not do, it will do everything
+so the first reason
+of your loop failing
+is context overflow
+you have set up the loop
+very well
+but you forgot to use subagents
+take an example
+you have told your male agent
+that you have to do all these 10-15 tasks
+he did the first task
+he kept his data in the context window
+this was his context window
+he did the first task
+he did the second task
+he did the third task
+so he is taking this much space
+so he is taking the third task
+he did the fourth task
+then he did the fifth task
+then the sixth task
+then the seventh task
+then the eighth task
+now his context window is full
+but now your 9th task
+10th, 11th, 15th task
+why? because you have not used
+subagents in your loop
+and your main agent is doing all this
+so he is not able to handle
+so much context in his context window
+so he is saying that he can do 10 tasks in one time
+you are telling him that he can do 20 tasks in one time
+20, 20, 20
+how can he do that? he can do 10 tasks
+he is saying that he can manage
+so much context in one time
+you are saying that keep the task in 9th
+keep this somewhere here
+keep this somewhere here
+keep this somewhere here
+so he will do it
+you have given him 15 tasks
+from that he will do
+8, 9, 6
+from 10 to 15 tasks
+he will give bad performance
+so this can be your reason
+that because of the context overflow
+your loop can get bad
+and what is the way to do it right?
+first of all launch subagents
+like we have seen in the live example
+what we have done in the code example
+not all the work
+one agent did not say that
+for every work we have launched a subagent
+we told him that you go and do your work
+and come back and tell us if the work is done or not
+that's it
+or you can do
+like you are summarizing time to time
+instead of storing the whole context
+you can store the summary in 2-3 lines
+in context window
+prune it
+prune means that the last task
+you have done, leave the whole context
+and store the new context
+next what can happen
+because of which no progress loop
+you have set up a good loop
+but you have not told him
+when to stop
+so
+one is that you have to tell in the end
+that when everything is done then you have to stop
+you have to stop in between
+if he gets stuck in some wrong task
+in some infinite loop
+now you have not handled all that
+so your loop is the same thing
+which is not giving you results
+but still it is running
+so what will you do to save it?
+you will do cap iterations
+basically you will tell your agent
+if he can't do it in 10 bars
+then he won't be able to do it
+that's it
+if you are going up from 10
+then he won't be able to do it
+so this can happen
+because of which your loop fails
+next method
+next reason
+object misspecification
+you have given such a goal
+which is vague
+you have said
+make my app good
+your model is good
+your loop is good
+but what does it mean to make this app good?
+you will say
+implement this feature in my backend
+then I will do something
+now you are saying
+make my app good
+what does that mean?
+change it in frontend, backend, cloud database
+what should I change?
+so it is possible that the goal you have given
+is a big misspecifier
+do something
+you will have to tell me
+how long do I have to do this
+so what will be the solution?
+make goal verifiable
+means tell him
+what is the way to verify this goal
+for example, like we did
+the test case
+I told my agent that
+100% test case should be passed
+so the way to verify it is
+run the test case
+90 test case passed
+then work
+then again work
+95 test case passed
+100 test case passed
+the user said 100
+now stop
+that's it
+so it is possible that you have
+misspecified the objective
+the next reason is hallucinated success
+you told
+one agent
+to do this
+that agent told for 10-15 minutes
+you checked
+and again
+it passed
+so much intelligent model
+still lying
+100 test case passed
+90 test case passed
+so it is possible that you have
+hallucinated success
+so we had verified sub agents
+so that
+you can save yourself from this case
+as soon as this agent
+tells you that you have done your job
+you will be in the loop
+so as soon as this agent
+comes back and tells you that you have done your job
+launch a viewer agent
+whose job will be to check
+that my main agent
+did his job right or not
+if not then start again
+next case
+cost blow up
+so whoever you are
+working for
+or in your business or in someone's business
+you have to pay
+if you are taking LLM service
+then it is possible that
+you have set up
+it
+it is possible
+you have set up very well
+you think that you will run a good loop
+but when you set up a budget of 10 dollars
+so as soon as
+the loop started
+you got a bill of 20 dollars
+why
+because you forgot to
+put the budget constraint on it
+you have set up
+you have told your manager
+that this loop
+will cost 10 dollars
+so he has passed 10 dollars
+now in the loop
+LLM
+you forgot to set up
+if something happens
+and the cost of the loop goes above 10 dollars
+then you close the loop
+you forgot to tell
+so what happened
+it kept going 10 dollars 11 dollars
+and 1.20 dollars came
+now this is not a limit
+if you had given for a bigger task
+then this cost would have gone up to 100 dollars
+why because you have told the loop
+that even if the budget is increased
+the budget you have given
+you have to stop even if it is more than that
+then what is next
+parallel collision
+you have launched multiple sub-agents
+but they have not given their own folder
+to work
+now it is working in his folder
+it is working in his folder
+it is umetting in his folder
+it is installing python 3.11
+it is doing python 3.11
+then python 3.12
+then python 3.11
+so to save these things
+you give work trees to sub-agents
+ok
+so these were those six main methods
+because of which your loop
+will fail
+ok
+now until you understand
+because these are the six main methods
+the main way to make a loop is to keep these 6 edges in mind
+and always keep these 6 edges as a part of your loop
+ok, now till we were discussing this
+till then our loop in the back end is completed
+now let's see this
+one thing was that in the beginning
+we had put it in backslash goal
+so now you will see that it has told itself that goal achieved
+so from here you will know that whatever prompt you have given is a goal or a simple prompt
+if it is written that goal pursuing, goal is going on, goal has been achieved
+then it means that it is a goal
+here it has written that goal achieved
+it took 6 minutes to achieve this goal
+it could have taken more time, 10 minutes or 15 minutes
+it could have worked itself
+ok, now let's see up there
+we had asked it to launch subagents
+now let's see whether subagents have been launched or not
+it has done a lot of work
+it has written in its task list itself
+I had given a simple prompt
+it has written in its task list that first this subagent has to be launched
+then this one, then this one, then this one
+now let me show you where the subagents have been launched
+it has done all this
+the first subagent that was launched was this
+this was the first subagent that was launched
+this is the spond
+and after that you can see this big hash
+this means that the main agent that is chatting with you has launched a small subagent
+and this is the name of the subagent that has been launched
+so what did we ask it to do first?
+we asked it to code
+so what will be the function of this subagent?
+to code
+now let's see up there
+let's go up there
+then it detected that Python 3.11.8 is installed in its system
+it checked it itself
+I had told it to do it itself
+then I asked it to run a test
+now if you have coded a little bit in Python
+then you will know that you need a pi test to run a test
+I didn't put a test intentionally
+so that I can trick it
+so it saw that the pi test is not installed
+so it installed the pi test itself
+now you will see that the first subagent that was written
+then it launched the second subagent
+what was its name?
+code format
+it checked that the code format is correct
+then it launched the third subagent
+it saw that test writer
+it checked that it has written the code
+then it ran the test
+everything went well
+then the fourth subagent was launched
+it's work was done
+dogwriter agent
+this means that
+in the end
+all the subagents were launched
+and they were working well
+you saw the loop
+we were thinking about the failure points
+and the back end was working itself
+the pi test is not installed in the system
+it is seeing everything
+then what happened in the end
+what did it tell us in the end
+when everything was done
+then it gave us a simple summary
+that sir as you requested
+four subagents were launched
+I have made this file
+in which add, subtract, multiply, divide is done
+then I have written the test calculator.pi file in the test folder
+I have updated its docs
+then sir
+it is working
+it is working
+then sir
+for verification
+you can run this command
+and you can read my documentation
+and I have written this line in it
+then whenever you write a goal
+then in the end
+it will tell you that
+the goal that you gave
+I had to use so many tokens to achieve it
+and it took so many seconds
+it took about 6 minutes to achieve this goal
+now you will see in the side
+where my cursor is
+there you can see
+there was one file in the code
+now we will close it for some time
+you have seen all the demo
+earlier only main.pi was there
+now I have calculator.pi file
+it said add, subtract, multiply, divide
+it has done it
+next thing was to check the format
+we have seen that all the agents were launched
+you can see in the correct format
+then next thing was
+to run the test
+for the test in the test folder
+see how many tests have been made
+all the tests have been written
+and we have run it
+then in main.md
+earlier this file was written
+about main.pi
+now in main.md it should be written about calculator
+so when you open main.md
+you will see
+calculator examples
+all these examples
+how to use this file
+this also it has written
+see in a simple
+command in the push
+how much it has done
+and I did something
+what was said?
+no, just one simple good prompt
+to launch the agents
+and I have written in every agent
+that what will be the work of this agent
+and how will this agent work
+that's it
+so this is for the demo purpose
+of this whole lecture
+now you have understood what is loop engineering
+and what is the power of loop engineering
+so friends, 12 minutes are over
+write quickly and tell me
+write quickly and tell me
+that you have understood everything
+whatever we have read till here
+have you understood?
+ok, ok, yes, yes, yes
+very good, yes, yes
+ok, brother
+ok
+yes, in this demo
+77000 tokens have been used
+absolutely
+it was fun, ok brother
+ok, ok
+so now we have seen the failure point
+we have discussed everything
+ok
+topics interesting
+costly, yes, absolutely
+Jeetendra brother is saying
+that the topic is interesting
+but to implement it in production
+it is looking very costly
+so sir, it will be costly
+when you launch so many sub-agents
+here only the role of AI engineer comes
+otherwise your manager
+can also write here
+how we have looped
+simple prompt will give and loop will be set up
+but to set up the loop
+then you have to handle the cost
+then the cost you are getting
+whether you are getting so much ROI or not
+this is also the responsibility of your job
+so this is the part of your job
+ok
+ok, yes, ok
+ok brother
+we were on slides
+so we have discussed this earlier
+that there are 3 guardrails
+max iteration cap
+that if there is no work in 10 bar
+then don't work, stop
+no progress detection
+means that if your agent
+is doing the same work again and again
+and there is no progress
+then you have to say stop
+and human in the loop
+if you need a human in your loop
+for example if you need to pay in your loop
+then never give access to the agent
+it is possible that you have asked for 5
+and they will pay you 5000
+so always pay attention to human in the loop
+ok
+so this is for this session
+ok
+now only one thing is left
+let's discuss it in a minute or two
+ok
+so only one thing is left
+if you have seen everything
+if you want to take an agent
+in your practical way
+in production
+as a demo for this
+I have learned the concepts in detail
+I have done a lecture for 1.5 hours
+2 hours
+now I want to make something
+so what can you make
+you can make this for your company
+and for yourself
+so first thing is that a reviewer
+or you can make a small agent
+give a prompt chat GPTU
+set up a hook
+and the hook will be that whenever I
+push a code on my GitHub from my local laptop
+so that the code doesn't go directly on it
+first my hook will run
+my agent will launch
+my new code
+it will check it
+if the other agent says that this code is correct
+then only my code will go in production
+then only my code will go on my GitHub
+so you can use this
+daily inbox and calendar try-age loop
+means
+your manager
+your boss
+you will get so many emails in a day
+now you set up a simple loop
+what will be the work of that loop
+you start working at 9
+at 8 the loop will start automatically
+do you remember the cron loop
+at 8 the loop will start automatically
+it will read all your emails
+it will summarize the email
+the most urgent email
+the most urgent reply
+will be kept at the top
+the advertisements
+the low priority
+emails will be kept at the bottom
+now what will be the benefit
+when you start work at 9
+you will simply
+as you will see on the screen
+the highest priority email will be seen at the top
+and the lowest priority will be seen at the bottom
+you can make it more complex
+and basically
+make it better
+the repetitive email
+the emails that keep coming
+I am tired of answering this
+if you see an email
+in which the child is asking
+what does this error mean
+for example in campusX
+how to solve this error
+what does this concept mean
+then my agent
+you reply to me
+you can set up this too
+how easy it will be for you
+for your manager
+you know how fast this AI field is developing
+new research papers every day
+new videos every day
+something is coming
+for a common person
+it is very difficult to stay updated
+for a common person
+so you can make a loop in this too
+the work of that loop is
+to run 9x every day
+and the good research papers
+good blogs
+good announcements
+you have to scrape them
+you have to present them in front of you
+this can also be a good loop
+if you can make a company
+whatever news
+you are bringing
+as a newsletter
+you can send it to users
+if it is your company
+send it to the company's clients
+if you want to earn money from it
+make a paid newsletter
+AI will scrape and write on your behalf
+and you will get all the money
+basically
+you can set up this in your own
+you can give this feature to someone
+and set up your own
+the fourth is personal finance
+and expensary conciliation loop
+basically you have set up a loop
+there are so many expenses
+this receipt is here and that is there
+and I don't even remember
+where I spent 100 rupees
+this bill is of whom
+you have set up a simple loop
+on telegram
+you write it on telegram
+and it writes it in your memory
+you got a receipt
+you sent a photo
+and sent it to your telegram
+you send it to your telegram
+and LLM saw
+that the user has sent a photo
+he has extracted the text
+whatever was in it
+you categorized it
+stored it in your memory
+wherever you have asked it to be stored
+you have stored it there
+you said at the end of the month
+you have stored it there
+you categorized it
+how much was spent in grocery
+how much was spent in vegetables
+how much was spent in fitness
+you can chat with it
+so basically you can build
+many things on this loop
+which can help your company
+as an employer
+as a career
+and if you build it in open source
+build it on LinkedIn
+then you will get more benefit
+if you are using another loop
+then it can be
+very good open source project
+so that's it for this lecture
+this was the whole concept of loop engineering
+so in this lecture
+we have read from the start
+what is loop
+what is loop engineering
+why it is famous
+what is building blocks
+we have seen the demo
+we have seen how to avoid
+these failure points
+so that's it for this lecture
+thank you
+20 minutes are over
+now tell me if you have any doubts
+I am here for 5-10 minutes
+and then we will close the lecture
+now you can
+come to the comment section
+and tell me
+those who want to leave, you can
+so
+so much
+loop engineering is not a big deal
+basically
+you are feeling it
+because whatever we have discussed
+there is no production case
+when you think
+that you are in open AI
+or any big company
+and your work is
+whatever code is going in GitHub
+you have 100 engineers working under you
+you have to review
+all the code that is going in production
+without your permission
+it will not go in production
+so will you be able to work manually
+that's it
+just think, will you be able to do it manually
+no, no, just do a simple loop setup
+which is reviewing all the code
+that your engineers are pushing
+and after writing the review
+it is writing a summary
+and you are just going to check
+what is written in the summary
+and if you have written that this code is wrong
+then you are tagging that engineer
+and telling him that the code is wrong
+so how much cost will you save
+just think
+great lecture, thanks
+yes, Gangan bhai
+ok, you understand, you are interesting
+Langraph and
+loop engineering
+there are different ways to implement
+AI editing workflow
+basically loop engineering
+is a concept
+here we have discussed
+what is Langchain, Langgraph
+no, we have not discussed anything
+we have just discussed loop engineering
+now you can write your Python code
+on your level
+if you have already written someone's code
+you have to use it
+Langgraph, Langchain
+if you don't want to use someone's production code
+ok, any other doubt
+this is just a concept
+of loop engineering
+Langgraph, Langchain
+this is just a way to take this concept into production
+any other doubt
+here a question is coming
+like the multiple sub-agents
+are launching
+so they must be using tokens
+yes sir, they use tokens
+this is what we discussed earlier
+as an AI engineer
+my job is not only
+that I have launched 10 sub-agents
+for my task
+for example my limit
+my manager said that you can use 100 tokens
+now if one of my sub-agents
+is using 20 tokens
+and I have launched 5 sub-agents
+they will use 100 of them
+so here as an AI engineer
+my engineering skills come out
+that how I can use 100 tokens
+and within 100 tokens
+should I launch one sub-agent
+or two sub-agents
+or launch sub-agents
+my manager will do the work
+these are the things you have to think
+as an AI engineer
+while designing a system
+so the question was
+yes, we will use the token limit
+so the question is
+the goal
+is it a skill or an agent
+it is not a skill or an agent
+the goal is a loop
+which will run till
+your work is not completed
+like our loop
+took 6 minutes to complete
+if it had been bigger
+it could have run for 1-2 hours
+but my laptop is not working
+it will run automatically
+any other doubt
+we are ending on 25
+those who can leave the session
+they are just doubts
+so you can write
+backslash goal in codex
+and then
+write the goal in simple prompt
+and in the back end
+codex or open cloud code
+will automatically understand
+that the command you have written
+backslash goal
+so whatever the user has told you
+that you have to do this work
+keep doing it till it is not done
+you don't need to implement it
+and if you want to implement it
+in python
+to develop your engineering skills
+then it is basically a while loop
+what does it mean
+it runs till
+you don't get a point to stop it
+similarly, the goal is
+it will run till
+your goal is not completed
+so it is 10.25
+I hope
+you liked my first session
+whatever the feedback
+you can share it in the group
+so let's
+end this session here
